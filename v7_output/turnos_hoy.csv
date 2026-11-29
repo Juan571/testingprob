@@ -1,1 +1,7 @@
-﻿
+﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
+2026-11-29 08:00:00,2026-11-29,08:00,MISS,"alacran,jirafa,ardilla,tigre,aguila,lapa,cebra,camello,iguana,oso","burro,delfin",,alacran,0.02924892261651436
+2026-11-29 09:00:00,2026-11-29,09:00,HIT,"alacran,jirafa,ardilla,aguila,camello,tigre,iguana,lapa,oso,leon","jirafa,pavo",jirafa,alacran,0.0292201734359269
+2026-11-29 10:00:00,2026-11-29,10:00,HIT,"alacran,ardilla,aguila,perro,camello,cochino,gallo,zamuro,cebra,carnero","aguila,vaca",aguila,alacran,0.029347487661586482
+2026-11-29 11:00:00,2026-11-29,11:00,HIT,"alacran,gallo,oso,leon,carnero,cochino,camello,cebra,lapa,zamuro","cebra,leon","cebra,leon",alacran,0.029419077776027494
+2026-11-29 12:00:00,2026-11-29,12:00,HIT,"perro,alacran,oso,carnero,gallo,paloma,cochino,zamuro,lapa,ardilla","cochino,iguana",cochino,perro,0.0283059293149497
+2026-11-29 13:00:00,2026-11-29,13:00,MISS,"alacran,perro,camello,oso,paloma,carnero,ardilla,zamuro,lapa,gato","perico,pescado",,alacran,0.02936821294919784
