@@ -6,3 +6,8 @@
 2026-11-28 12:00:00,2026-11-28,12:00,MISS,"jirafa,toro,pescado,lapa,zorro,tigre,caiman,venado,raton,delfin","burro,mono",,jirafa,0.028090265479481086
 2026-11-28 13:00:00,2026-11-28,13:00,HIT,"gallo,jirafa,toro,lapa,pescado,zorro,caiman,tigre,alacran,ardilla","pescado,vaca",pescado,gallo,0.02850637172301731
 2026-11-28 14:00:00,2026-11-28,14:00,MISS,"gallo,zorro,jirafa,alacran,lapa,tigre,caiman,chivo,elefante,raton","caballo,ciempies",,gallo,0.028490507495553125
+2026-11-28 15:00:00,2026-11-28,15:00,HIT,"tigre,lapa,gallo,jirafa,chivo,zorro,elefante,ardilla,iguana,raton","chivo,elefante","chivo,elefante",tigre,0.028063482430213588
+2026-11-28 16:00:00,2026-11-28,16:00,HIT,"alacran,toro,lapa,tigre,aguila,zorro,ardilla,jirafa,gallo,iguana","venado,zorro",zorro,alacran,0.028461439938223712
+2026-11-28 17:00:00,2026-11-28,17:00,HIT,"alacran,lapa,ardilla,toro,aguila,tigre,gallo,perico,iguana,raton","elefante,perico",perico,alacran,0.028916989233464165
+2026-11-28 18:00:00,2026-11-28,18:00,MISS,"alacran,jirafa,tigre,aguila,lapa,toro,ardilla,gallo,iguana,cebra","pescado,rana",,alacran,0.028915023724178097
+2026-11-28 19:00:00,2026-11-28,19:00,HIT,"alacran,aguila,jirafa,tigre,gallo,lapa,cebra,iguana,toro,raton",toro,toro,alacran,0.0289038328396484
