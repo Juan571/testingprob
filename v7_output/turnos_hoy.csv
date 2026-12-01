@@ -1,11 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-11-30 08:00:00,2026-11-30,08:00,MISS,"camello,alacran,oso,elefante,burro,ardilla,chivo,gallo,zamuro,perro","aguila,gallina",,camello,0.028573817558521397
-2026-11-30 09:00:00,2026-11-30,09:00,MISS,"camello,alacran,burro,elefante,oso,gallo,ardilla,chivo,caiman,zamuro","cebra,mono",,camello,0.028515211690500954
-2026-11-30 10:00:00,2026-11-30,10:00,HIT,"elefante,burro,alacran,ardilla,gallo,oso,zorro,zamuro,perro,chivo","ballena,perro",perro,elefante,0.027941479684086352
-2026-11-30 11:00:00,2026-11-30,11:00,MISS,"burro,elefante,gallo,alacran,camello,oso,toro,zorro,chivo,rana","pavo,perico",,burro,0.02814812549260205
-2026-11-30 12:00:00,2026-11-30,12:00,HIT,"elefante,toro,gallo,vaca,camello,zorro,chivo,ardilla,alacran,pescado","zamuro,zorro",zorro,elefante,0.028121783187063414
-2026-11-30 13:00:00,2026-11-30,13:00,HIT,"toro,burro,vaca,camello,chivo,rana,pescado,gallo,ardilla,alacran","pavo,rana",rana,toro,0.0282459540896983
-2026-11-30 14:00:00,2026-11-30,14:00,MISS,"elefante,vaca,toro,pescado,gallo,alacran,camello,chivo,jirafa,ardilla","burro,tigre",,elefante,0.02837331467164405
-2026-11-30 15:00:00,2026-11-30,15:00,HIT,"vaca,elefante,toro,pescado,alacran,camello,gallo,cochino,iguana,ardilla","vaca,zorro",vaca,vaca,0.0285965156523976
-2026-11-30 16:00:00,2026-11-30,16:00,MISS,"elefante,pescado,chivo,camello,cochino,leon,ardilla,alacran,carnero,delfin","gallo,perico",,elefante,0.02850578983964897
-2026-11-30 17:00:00,2026-11-30,17:00,MISS,"elefante,toro,pescado,alacran,ardilla,carnero,jirafa,iguana,chivo,oso","aguila,leon",,elefante,0.02822720711073102
+﻿
