@@ -1,1 +1,6 @@
-﻿
+﻿datetime,date,time,status,top_list,real_animals,hit_animals
+2026-12-04 08:00:00,2026-12-04,08:00,HIT,"vaca,venado,gallina,alacran,jirafa,pavo,iguana,pescado,perro,caballo,rana,cebra,camello,leon","culebra,iguana",iguana
+2026-12-04 09:00:00,2026-12-04,09:00,HIT,"vaca,alacran,venado,leon,ardilla,pavo,gallo,caiman,perro,toro,pescado,caballo,camello,perico","carnero,toro",toro
+2026-12-04 10:00:00,2026-12-04,10:00,MISS,"gallina,venado,alacran,ardilla,pavo,jirafa,gallo,pescado,perro,chivo,leon,camello,zamuro,cebra","aguila,zorro",
+2026-12-04 11:00:00,2026-12-04,11:00,MISS,"vaca,alacran,venado,gallo,jirafa,chivo,pavo,delfin,perro,pescado,rana,ardilla,mono,leon","elefante,tigre",
+2026-12-04 12:00:00,2026-12-04,12:00,HIT,"venado,gallina,chivo,paloma,pavo,ardilla,jirafa,vaca,gallo,delfin,alacran,perro,perico,camello","gallina,tigre",gallina

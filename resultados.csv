@@ -24308,6 +24308,11 @@ date,lottery,number,animal,time
 2026-12-03,lagranjita,37,ballena,05:00 PM
 2026-12-03,lagranjita,20,cochino,06:00 PM
 2026-12-03,lagranjita,1,carnero,07:00 PM
+2026-12-04,lagranjita,36,culebra,08:00 AM
+2026-12-04,lagranjita,2,toro,09:00 AM
+2026-12-04,lagranjita,9,aguila,10:00 AM
+2026-12-04,lagranjita,10,tigre,11:00 AM
+2026-12-04,lagranjita,25,gallina,12:00 PM
 2021-01-02,lottoactivo,0,delfin,08:00 AM
 2021-01-02,lottoactivo,10,tigre,09:00 AM
 2021-01-02,lottoactivo,31,lapa,10:00 AM
@@ -47868,6 +47873,11 @@ date,lottery,number,animal,time
 2026-12-03,lottoactivo,3,ciempies,05:00 PM
 2026-12-03,lottoactivo,9,aguila,06:00 PM
 2026-12-03,lottoactivo,31,lapa,07:00 PM
+2026-12-04,lottoactivo,24,iguana,08:00 AM
+2026-12-04,lottoactivo,1,carnero,09:00 AM
+2026-12-04,lottoactivo,15,zorro,10:00 AM
+2026-12-04,lottoactivo,29,elefante,11:00 AM
+2026-12-04,lottoactivo,10,tigre,12:00 PM
 2022-02-21,lottoactivoint,24,iguana,08:30 AM
 2022-02-21,lottoactivoint,22,camello,09:30 AM
 2022-02-21,lottoactivoint,25,gallina,10:30 AM
@@ -67736,3 +67746,8 @@ date,lottery,number,animal,time
 2026-12-03,lottoactivoint,24,iguana,05:30 PM
 2026-12-03,lottoactivoint,14,paloma,06:30 PM
 2026-12-03,lottoactivoint,25,gallina,07:30 PM
+2026-12-04,lottoactivoint,0,delfin,08:30 AM
+2026-12-04,lottoactivoint,8,raton,09:30 AM
+2026-12-04,lottoactivoint,12,caballo,10:30 AM
+2026-12-04,lottoactivoint,13,mono,11:30 AM
+2026-12-04,lottoactivoint,30,caiman,12:30 PM
