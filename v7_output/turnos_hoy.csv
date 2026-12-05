@@ -1,13 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-04 08:00:00,2026-12-04,08:00,MISS,"vaca,venado,gallina,alacran,jirafa,rana,perro,leon,pescado,cebra","culebra,iguana",,vaca,0.02836135217129335
-2026-12-04 09:00:00,2026-12-04,09:00,HIT,"vaca,alacran,venado,ardilla,leon,caiman,perro,gallo,pavo,toro","carnero,toro",toro,vaca,0.027859440679707838
-2026-12-04 10:00:00,2026-12-04,10:00,MISS,"gallina,alacran,venado,ardilla,pavo,jirafa,gallo,pescado,perro,chivo","aguila,zorro",,gallina,0.02847297636845036
-2026-12-04 11:00:00,2026-12-04,11:00,MISS,"venado,pavo,gallo,alacran,perro,vaca,delfin,jirafa,chivo,leon","elefante,tigre",,venado,0.028099420791288493
-2026-12-04 12:00:00,2026-12-04,12:00,HIT,"venado,pavo,gallina,chivo,paloma,ardilla,jirafa,alacran,vaca,delfin","gallina,tigre",gallina,venado,0.028406830360119328
-2026-12-04 13:00:00,2026-12-04,13:00,HIT,"chivo,ardilla,pavo,alacran,delfin,jirafa,gallo,paloma,venado,rana","pavo,rana","pavo,rana",chivo,0.028386910641113088
-2026-12-04 14:00:00,2026-12-04,14:00,HIT,"chivo,ardilla,vaca,gallo,paloma,alacran,delfin,venado,zamuro,perro","cochino,paloma",paloma,chivo,0.028279360510807663
-2026-12-04 15:00:00,2026-12-04,15:00,MISS,"ardilla,vaca,delfin,alacran,venado,leon,pescado,zamuro,jirafa,caballo","ciempies,gato",,ardilla,0.02811139699270458
-2026-12-04 16:00:00,2026-12-04,16:00,HIT,"chivo,ardilla,delfin,gallo,vaca,venado,leon,jirafa,pescado,caiman","caiman,cebra",caiman,chivo,0.028547056260941596
-2026-12-04 17:00:00,2026-12-04,17:00,HIT,"chivo,ardilla,vaca,delfin,gallo,venado,jirafa,raton,alacran,mono","alacran,pavo",alacran,chivo,0.02869706812826145
-2026-12-04 18:00:00,2026-12-04,18:00,HIT,"chivo,ardilla,delfin,gallo,venado,vaca,jirafa,raton,camello,zamuro","iguana,jirafa",jirafa,chivo,0.028843474206830623
-2026-12-04 19:00:00,2026-12-04,19:00,HIT,"chivo,ardilla,vaca,delfin,leon,raton,zamuro,gallo,mono,aguila","aguila,jirafa",aguila,chivo,0.028953585172729623
+﻿
