@@ -1,1 +1,3 @@
-﻿
+﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
+2026-12-06 08:00:00,2026-12-06,08:00,HIT,"jirafa,pavo,gallina,venado,paloma,delfin,rana,zamuro,cebra,caiman","cebra,mono",cebra,jirafa,0.028319276018687015
+2026-12-06 09:00:00,2026-12-06,09:00,MISS,"jirafa,pavo,gallina,cochino,venado,vaca,caiman,carnero,delfin,ciempies","ballena,leon",,jirafa,0.028256792393623744

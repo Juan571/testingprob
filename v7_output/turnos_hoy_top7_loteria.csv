@@ -1,1 +1,3 @@
-﻿
+﻿datetime,date,time,status,top_list,real_animals,hit_animals
+2026-12-06 08:00:00,2026-12-06,08:00,HIT,"jirafa,pavo,gallina,paloma,venado,zamuro,delfin,cebra,zorro,culebra,rana,camello,caiman,leon","cebra,mono",cebra
+2026-12-06 09:00:00,2026-12-06,09:00,MISS,"gallina,jirafa,pavo,cochino,venado,carnero,caiman,delfin,zorro,ardilla,culebra,vaca,ciempies,rana","ballena,leon",
