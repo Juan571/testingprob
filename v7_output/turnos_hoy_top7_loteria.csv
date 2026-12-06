@@ -1,13 +1,1 @@
-﻿datetime,date,time,status,top_list,real_animals,hit_animals
-2026-12-05 08:00:00,2026-12-05,08:00,HIT,"chivo,ardilla,vaca,delfin,zamuro,camello,gallo,mono,pescado,caballo,ballena,carnero,zorro,leon","paloma,zorro",zorro
-2026-12-05 09:00:00,2026-12-05,09:00,HIT,"chivo,ardilla,vaca,delfin,venado,ballena,zamuro,leon,pescado,raton,carnero,lapa,caballo,gallo","ballena,toro",ballena
-2026-12-05 10:00:00,2026-12-05,10:00,HIT,"ardilla,chivo,zamuro,venado,pescado,gallo,raton,caballo,perico,mono,lapa,gallina,leon,camello","ballena,raton",raton
-2026-12-05 11:00:00,2026-12-05,11:00,HIT,"chivo,ardilla,venado,carnero,gallo,vaca,leon,pescado,zamuro,mono,perro,gallina,lapa,caballo","gallo,zorro",gallo
-2026-12-05 12:00:00,2026-12-05,12:00,HIT,"chivo,ardilla,venado,zamuro,vaca,carnero,leon,mono,tigre,lapa,pescado,culebra,delfin,elefante","ardilla,iguana",ardilla
-2026-12-05 13:00:00,2026-12-05,13:00,MISS,"chivo,carnero,delfin,venado,zamuro,oso,tigre,cochino,vaca,perro,culebra,leon,elefante,caballo","alacran,gallo",
-2026-12-05 14:00:00,2026-12-05,14:00,HIT,"carnero,tigre,venado,vaca,gallina,zamuro,delfin,culebra,lapa,aguila,elefante,perro,pescado,oso","elefante,mono",elefante
-2026-12-05 15:00:00,2026-12-05,15:00,HIT,"tigre,gallina,carnero,venado,cochino,chivo,vaca,delfin,aguila,rana,lapa,culebra,pescado,gato","alacran,lapa",lapa
-2026-12-05 16:00:00,2026-12-05,16:00,MISS,"tigre,cochino,aguila,carnero,venado,caballo,vaca,delfin,paloma,gallina,chivo,rana,zamuro,culebra","gato,iguana",
-2026-12-05 17:00:00,2026-12-05,17:00,HIT,"pavo,cochino,carnero,aguila,vaca,paloma,venado,ciempies,chivo,delfin,jirafa,culebra,pescado,zamuro","aguila,tigre",aguila
-2026-12-05 18:00:00,2026-12-05,18:00,MISS,"gallina,pavo,jirafa,carnero,cochino,chivo,vaca,venado,paloma,delfin,pescado,ciempies,rana,zamuro","gallo,raton",
-2026-12-05 19:00:00,2026-12-05,19:00,HIT,"gallina,venado,pavo,jirafa,carnero,chivo,pescado,vaca,paloma,delfin,caiman,zamuro,ciempies,rana","chivo,toro",chivo
+﻿
