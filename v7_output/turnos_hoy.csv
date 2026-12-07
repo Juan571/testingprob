@@ -9,3 +9,5 @@
 2026-12-06 15:00:00,2026-12-06,15:00,MISS,"pavo,jirafa,zorro,gallina,aguila,zamuro,caiman,rana,tigre,vaca","delfin,perro",,pavo,0.02812359320349141
 2026-12-06 16:00:00,2026-12-06,16:00,HIT,"zorro,jirafa,pavo,aguila,gallina,gallo,caiman,tigre,rana,venado","oso,rana",rana,zorro,0.02821139358589375
 2026-12-06 17:00:00,2026-12-06,17:00,MISS,"jirafa,aguila,gallina,gallo,carnero,ballena,caiman,elefante,tigre,lapa","iguana,paloma",,jirafa,0.028398371941773942
+2026-12-06 18:00:00,2026-12-06,18:00,MISS,"jirafa,pavo,aguila,gallo,tigre,carnero,lapa,elefante,chivo,toro","ardilla,mono",,jirafa,0.028450912614688986
+2026-12-06 19:00:00,2026-12-06,19:00,MISS,"zorro,jirafa,gallo,aguila,pavo,chivo,gallina,carnero,elefante,tigre","ballena,toro",,zorro,0.028420648074924556
