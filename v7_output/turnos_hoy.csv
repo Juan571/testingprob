@@ -1,13 +1,5 @@
 ﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-06 08:00:00,2026-12-06,08:00,HIT,"jirafa,pavo,gallina,venado,paloma,delfin,rana,zamuro,cebra,caiman","cebra,mono",cebra,jirafa,0.028319276018687015
-2026-12-06 09:00:00,2026-12-06,09:00,MISS,"jirafa,pavo,gallina,cochino,venado,vaca,caiman,carnero,delfin,ciempies","ballena,leon",,jirafa,0.028256792393623744
-2026-12-06 10:00:00,2026-12-06,10:00,HIT,"jirafa,pavo,gallina,paloma,carnero,cochino,zorro,ciempies,caiman,ardilla","cebra,cochino",cochino,jirafa,0.028390218632437618
-2026-12-06 11:00:00,2026-12-06,11:00,HIT,"pavo,jirafa,paloma,gallina,zorro,ciempies,caiman,delfin,venado,carnero","ardilla,paloma",paloma,pavo,0.028414993937974458
-2026-12-06 12:00:00,2026-12-06,12:00,HIT,"jirafa,pavo,gallina,caiman,venado,ciempies,delfin,carnero,rana,tigre","alacran,ciempies",ciempies,jirafa,0.028587562933466655
-2026-12-06 13:00:00,2026-12-06,13:00,HIT,"jirafa,pavo,gallina,zorro,rana,delfin,venado,caiman,iguana,carnero","gato,iguana",iguana,jirafa,0.02837900058605095
-2026-12-06 14:00:00,2026-12-06,14:00,HIT,"jirafa,pavo,zorro,carnero,delfin,rana,zamuro,aguila,caiman,venado","cochino,delfin",delfin,jirafa,0.02855809145711833
-2026-12-06 15:00:00,2026-12-06,15:00,MISS,"pavo,jirafa,zorro,gallina,aguila,zamuro,caiman,rana,tigre,vaca","delfin,perro",,pavo,0.02812359320349141
-2026-12-06 16:00:00,2026-12-06,16:00,HIT,"zorro,jirafa,pavo,aguila,gallina,gallo,caiman,tigre,rana,venado","oso,rana",rana,zorro,0.02821139358589375
-2026-12-06 17:00:00,2026-12-06,17:00,MISS,"jirafa,aguila,gallina,gallo,carnero,ballena,caiman,elefante,tigre,lapa","iguana,paloma",,jirafa,0.028398371941773942
-2026-12-06 18:00:00,2026-12-06,18:00,MISS,"jirafa,pavo,aguila,gallo,tigre,carnero,lapa,elefante,chivo,toro","ardilla,mono",,jirafa,0.028450912614688986
-2026-12-06 19:00:00,2026-12-06,19:00,MISS,"zorro,jirafa,gallo,aguila,pavo,chivo,gallina,carnero,elefante,tigre","ballena,toro",,zorro,0.028420648074924556
+2026-12-07 08:00:00,2026-12-07,08:00,HIT,"zorro,aguila,jirafa,pavo,tigre,elefante,chivo,gallo,raton,lapa","elefante,pescado",elefante,zorro,0.028660092424367956
+2026-12-07 09:00:00,2026-12-07,09:00,HIT,"zorro,aguila,pavo,gallo,tigre,chivo,lapa,alacran,jirafa,carnero","chivo,zorro","chivo,zorro",zorro,0.028696606071823342
+2026-12-07 10:00:00,2026-12-07,10:00,HIT,"aguila,gallo,pavo,raton,tigre,alacran,carnero,lapa,jirafa,zamuro","gallo,toro",gallo,aguila,0.028305916348746008
+2026-12-07 11:00:00,2026-12-07,11:00,MISS,"aguila,pavo,alacran,raton,tigre,lapa,jirafa,cebra,gato,caiman","mono,rana",,aguila,0.028244929236117978
