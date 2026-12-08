@@ -1,5 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-07 08:00:00,2026-12-07,08:00,HIT,"zorro,aguila,jirafa,pavo,tigre,elefante,chivo,gallo,raton,lapa","elefante,pescado",elefante,zorro,0.028660092424367956
-2026-12-07 09:00:00,2026-12-07,09:00,HIT,"zorro,aguila,pavo,gallo,tigre,chivo,lapa,alacran,jirafa,carnero","chivo,zorro","chivo,zorro",zorro,0.028696606071823342
-2026-12-07 10:00:00,2026-12-07,10:00,HIT,"aguila,gallo,pavo,raton,tigre,alacran,carnero,lapa,jirafa,zamuro","gallo,toro",gallo,aguila,0.028305916348746008
-2026-12-07 11:00:00,2026-12-07,11:00,MISS,"aguila,pavo,alacran,raton,tigre,lapa,jirafa,cebra,gato,caiman","mono,rana",,aguila,0.028244929236117978
+﻿
