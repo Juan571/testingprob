@@ -4,3 +4,10 @@
 2026-12-08 10:00:00,2026-12-08,10:00,MISS,"ardilla,iguana,ballena,alacran,gato,zorro,elefante,tigre,pavo,leon","cochino,perico",,ardilla,0.028245407556952973
 2026-12-08 11:00:00,2026-12-08,11:00,HIT,"iguana,ballena,alacran,zorro,ardilla,gato,mono,tigre,pavo,elefante","ardilla,oso",ardilla,iguana,0.02834462869040698
 2026-12-08 12:00:00,2026-12-08,12:00,HIT,"iguana,alacran,paloma,ballena,gato,mono,tigre,elefante,rana,jirafa","mono,pavo",mono,iguana,0.028663185950256853
+2026-12-08 13:00:00,2026-12-08,13:00,HIT,"iguana,alacran,gato,ballena,elefante,rana,toro,zorro,tigre,delfin","raton,zorro",zorro,iguana,0.028797519925991177
+2026-12-08 14:00:00,2026-12-08,14:00,MISS,"iguana,alacran,ballena,gallo,gato,rana,toro,delfin,jirafa,tigre","carnero,leon",,iguana,0.02883961539261036
+2026-12-08 15:00:00,2026-12-08,15:00,HIT,"iguana,paloma,ballena,gallo,gato,elefante,chivo,jirafa,perro,pescado","gato,pescado","gato,pescado",iguana,0.028849821170457382
+2026-12-08 16:00:00,2026-12-08,16:00,MISS,"iguana,toro,gallo,paloma,alacran,ballena,rana,delfin,elefante,chivo","culebra,pavo",,iguana,0.028898695400048302
+2026-12-08 17:00:00,2026-12-08,17:00,HIT,"iguana,alacran,toro,gallo,paloma,rana,elefante,chivo,aguila,cebra","alacran,mono",alacran,iguana,0.02895852940569099
+2026-12-08 18:00:00,2026-12-08,18:00,HIT,"iguana,toro,gallo,ballena,jirafa,chivo,elefante,aguila,cebra,delfin","iguana,rana",iguana,iguana,0.028942949906616524
+2026-12-08 19:00:00,2026-12-08,19:00,HIT,"toro,gallo,ballena,paloma,chivo,elefante,jirafa,delfin,aguila,lapa","gallo,raton",gallo,toro,0.02858340849036631
