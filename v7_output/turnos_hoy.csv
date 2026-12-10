@@ -1,6 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-09 08:00:00,2026-12-09,08:00,HIT,"toro,ballena,jirafa,cebra,chivo,paloma,delfin,lapa,ciempies,vaca","cebra,perico",cebra,toro,0.02854030497536561
-2026-12-09 09:00:00,2026-12-09,09:00,MISS,"toro,paloma,ballena,delfin,elefante,chivo,jirafa,aguila,cochino,ciempies","ardilla,oso",,toro,0.02843724663769494
-2026-12-09 10:00:00,2026-12-09,10:00,HIT,"toro,paloma,delfin,cochino,ballena,ciempies,chivo,aguila,camello,elefante","ballena,vaca",ballena,toro,0.02857785903823424
-2026-12-09 11:00:00,2026-12-09,11:00,MISS,"cochino,ciempies,carnero,paloma,aguila,jirafa,camello,elefante,chivo,lapa","alacran,zorro",,cochino,0.028251660910658213
-2026-12-09 12:00:00,2026-12-09,12:00,MISS,"cochino,toro,carnero,delfin,aguila,camello,jirafa,elefante,chivo,venado","pescado,raton",,cochino,0.028270859916317403
+﻿
