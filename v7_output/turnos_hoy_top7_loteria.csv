@@ -1,1 +1,13 @@
-﻿
+﻿datetime,date,time,status,top_list,real_animals,hit_animals
+2026-12-10 08:00:00,2026-12-10,08:00,HIT,"cochino,carnero,mono,iguana,ardilla,camello,zorro,chivo,alacran,gallo,pavo,ciempies,perico,raton",chivo,chivo
+2026-12-10 09:00:00,2026-12-10,09:00,HIT,"mono,carnero,ardilla,camello,iguana,ciempies,pavo,zorro,leon,paloma,gallo,alacran,raton,perico","camello,jirafa",camello
+2026-12-10 10:00:00,2026-12-10,10:00,HIT,"cochino,carnero,ardilla,mono,iguana,pavo,alacran,zorro,raton,perico,ciempies,paloma,pescado,ballena","alacran,venado",alacran
+2026-12-10 11:00:00,2026-12-10,11:00,HIT,"iguana,carnero,mono,cochino,ardilla,zorro,perico,gallo,pavo,raton,ballena,culebra,paloma,elefante","ballena,toro",ballena
+2026-12-10 12:00:00,2026-12-10,12:00,MISS,"iguana,ardilla,mono,pavo,gallo,raton,paloma,cochino,perico,zorro,elefante,pescado,rana,aguila","caiman,culebra",
+2026-12-10 13:00:00,2026-12-10,13:00,MISS,"mono,ardilla,carnero,iguana,zorro,raton,gallo,rana,cochino,ciempies,pavo,pescado,paloma,perico","alacran,chivo",
+2026-12-10 14:00:00,2026-12-10,14:00,HIT,"carnero,zorro,mono,raton,ardilla,gallo,pescado,iguana,rana,paloma,perico,pavo,elefante,aguila","alacran,pavo",pavo
+2026-12-10 15:00:00,2026-12-10,15:00,MISS,"carnero,iguana,mono,gallo,rana,cochino,ardilla,raton,paloma,zorro,pescado,elefante,aguila,delfin","cebra,tigre",
+2026-12-10 16:00:00,2026-12-10,16:00,HIT,"carnero,gallo,rana,cochino,mono,raton,zorro,ardilla,pescado,ciempies,delfin,perico,elefante,oso","perico,pescado","perico,pescado"
+2026-12-10 17:00:00,2026-12-10,17:00,HIT,"mono,carnero,iguana,gallo,zorro,cochino,ciempies,paloma,elefante,vaca,aguila,lapa,gallina,gato","gallina,toro",gallina
+2026-12-10 18:00:00,2026-12-10,18:00,HIT,"raton,rana,mono,oso,ardilla,cochino,aguila,gallo,leon,delfin,elefante,paloma,gato,caballo","ardilla,oso","ardilla,oso"
+2026-12-10 19:00:00,2026-12-10,19:00,HIT,"iguana,raton,gallo,rana,mono,carnero,paloma,cochino,ciempies,vaca,aguila,delfin,elefante,gato","raton,toro",raton

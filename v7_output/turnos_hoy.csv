@@ -1,1 +1,13 @@
-﻿
+﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
+2026-12-10 08:00:00,2026-12-10,08:00,MISS,"cochino,carnero,mono,ardilla,iguana,camello,pavo,alacran,gallo,ciempies",chivo,,cochino,0.02921686697495964
+2026-12-10 09:00:00,2026-12-10,09:00,HIT,"mono,carnero,ardilla,iguana,camello,pavo,alacran,leon,paloma,ciempies","camello,jirafa",camello,mono,0.02848913030672621
+2026-12-10 10:00:00,2026-12-10,10:00,HIT,"cochino,carnero,mono,ardilla,iguana,alacran,pavo,raton,zorro,ciempies","alacran,venado",alacran,cochino,0.02898519493197007
+2026-12-10 11:00:00,2026-12-10,11:00,MISS,"cochino,mono,carnero,iguana,ardilla,pavo,gallo,perico,zorro,raton","ballena,toro",,cochino,0.028545903673041325
+2026-12-10 12:00:00,2026-12-10,12:00,MISS,"mono,ardilla,iguana,cochino,pavo,raton,zorro,gallo,paloma,perico","caiman,culebra",,mono,0.0284693936247082
+2026-12-10 13:00:00,2026-12-10,13:00,MISS,"mono,iguana,raton,ardilla,carnero,cochino,zorro,pavo,gallo,rana","alacran,chivo",,mono,0.028352330992032188
+2026-12-10 14:00:00,2026-12-10,14:00,MISS,"carnero,mono,zorro,raton,iguana,gallo,ardilla,rana,perico,pescado","alacran,pavo",,carnero,0.02829969955050471
+2026-12-10 15:00:00,2026-12-10,15:00,MISS,"carnero,iguana,mono,gallo,cochino,rana,raton,ardilla,zorro,paloma","cebra,tigre",,carnero,0.028230748533946397
+2026-12-10 16:00:00,2026-12-10,16:00,HIT,"carnero,cochino,mono,gallo,rana,raton,ardilla,pescado,zorro,perico","perico,pescado","perico,pescado",carnero,0.02812796217567159
+2026-12-10 17:00:00,2026-12-10,17:00,MISS,"carnero,mono,iguana,gallo,zorro,cochino,ciempies,paloma,elefante,aguila","gallina,toro",,carnero,0.02825078227580508
+2026-12-10 18:00:00,2026-12-10,18:00,HIT,"mono,raton,gallo,rana,ardilla,oso,cochino,paloma,elefante,aguila","ardilla,oso","ardilla,oso",mono,0.028186733910444524
+2026-12-10 19:00:00,2026-12-10,19:00,HIT,"raton,iguana,gallo,carnero,rana,mono,cochino,vaca,ciempies,paloma","raton,toro",raton,raton,0.028235731378408895
