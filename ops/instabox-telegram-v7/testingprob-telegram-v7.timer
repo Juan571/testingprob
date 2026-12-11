@@ -1,0 +1,9 @@
+[Unit]
+Description=Consulta cada minuto si hay un nuevo turno V7 publicado
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

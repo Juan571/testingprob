@@ -1,0 +1,13 @@
+[Unit]
+Description=Evalúa las alertas de Telegram del último V7 publicado por Instabox
+ConditionPathExists=%h/.config/testingprob-telegram-v7/telegram.json
+ConditionPathIsSymbolicLink=/data/workspace/testingprob/current
+
+[Service]
+Type=oneshot
+ExecStart=/data/workspace/testingprob/.venv/bin/python /data/workspace/testingprob/instabox-telegram-v7/ops/instabox-telegram-v7/notify.py run
+StateDirectory=testingprob-telegram-v7
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=yes
+TimeoutStartSec=35s
