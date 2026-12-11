@@ -11,8 +11,8 @@ Usar un checkout separado de la rama de código, en `/data/workspace/testingprob
 ```sh
 /data/workspace/testingprob/.venv/bin/python -B -m unittest -v
 /data/workspace/testingprob/.venv/bin/python notify.py preview
-systemd-analyze --user verify testingprob-telegram-v7.{service,timer}
-install -m 644 testingprob-telegram-v7.{service,timer} ~/.config/systemd/user/
+systemd-analyze --user verify testingprob-telegram-v7.{service,timer} testingprob-telegram-v7-commands.service
+install -m 644 testingprob-telegram-v7.{service,timer} testingprob-telegram-v7-commands.service ~/.config/systemd/user/
 systemctl --user daemon-reload
 ```
 
@@ -27,14 +27,30 @@ El timer revisa `current` cada minuto. El servicio solo lee la publicación: no 
    /data/workspace/testingprob/.venv/bin/python /data/workspace/testingprob/instabox-telegram-v7/ops/instabox-telegram-v7/notify.py configure && systemctl --user enable --now testingprob-telegram-v7.timer
    ```
 
-El token y destino quedan en un archivo de modo `0600` fuera de Git, en `~/.config/testingprob-telegram-v7/telegram.json`. No se necesitan comandos con el token como argumento ni pegarlo en un chat con terceros. Si se rota el token, ejecutar `configure` otra vez. No usar un bot con webhook configurado.
+El token y destino quedan en un archivo de modo `0600` fuera de Git, en `~/.config/testingprob-telegram-v7/telegram.json`. No se necesitan comandos con el token como argumento ni pegarlo en un chat con terceros. Para rotar el token, detener primero `testingprob-telegram-v7-commands.service`, volver a ejecutar `configure` y reactivar el servicio de comandos. No usar un bot con webhook configurado.
+
+## Consultar los últimos turnos por Telegram
+
+El comando `/ultimos` devuelve hasta tres turnos completos de la última publicación válida de V7, del más reciente al más antiguo, con los dos ganadores y el acierto o fallo del Top 10. Solo responde al usuario del chat privado vinculado. Se ejecuta en un servicio independiente de las alertas, con una consulta de larga duración y reanudación automática si falla.
+
+Después de vincular el bot:
+
+```sh
+python=/data/workspace/testingprob/.venv/bin/python
+dir=/data/workspace/testingprob/instabox-telegram-v7/ops/instabox-telegram-v7
+systemctl --user enable --now testingprob-telegram-v7-commands.service
+"$python" -B "$dir/commands.py" register
+```
+
+`register` añade `/ultimos` al menú del chat vinculado. `commands.py preview` muestra la respuesta sin contactar con Telegram.
 
 ## Diagnóstico y parada
 
 ```sh
 systemctl --user list-timers testingprob-telegram-v7.timer
 TZ=America/Caracas journalctl --user -u testingprob-telegram-v7.service -n 30 --no-pager
-systemctl --user disable --now testingprob-telegram-v7.timer
+TZ=America/Caracas journalctl --user -u testingprob-telegram-v7-commands.service -n 30 --no-pager
+systemctl --user disable --now testingprob-telegram-v7.timer testingprob-telegram-v7-commands.service
 ```
 
 `preview` no envía mensajes ni escribe estado. Si Telegram rechaza el envío se permite reintentar mientras el próximo turno todavía esté pendiente. Si no puede confirmarse que Telegram recibió la petición, no se vuelve a enviar ese turno automáticamente: la API no ofrece una clave de idempotencia. El estado de turnos ya intentados se conserva fuera de Git en el directorio de estado del servicio.

@@ -5,6 +5,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import Mock, patch
 
+import commands
 import notify
 
 
@@ -132,6 +133,56 @@ class NotificationTests(unittest.TestCase):
         self.assertEqual(api.call_args.kwargs["chat_id"], 42)
         self.assertEqual(config.stat().st_mode & 0o777, 0o600)
         self.assertEqual(notify.read_json(config)["chat_id"], 42)
+
+
+    def test_recent_results_use_latest_completed_turns_without_requiring_forecast(self):
+        release, now = self.release("recent", "HMHPM", forecast_offset=1)
+        reply = commands.recent_message(release, now)
+        self.assertIn("últimos turnos completos (3)", reply)
+        self.assertNotIn("11:00", reply)  # El turno de las 11:00 tiene solo una lotería.
+        self.assertNotIn("08:00", reply)
+        self.assertLess(reply.index("12:00 · ❌ Fallo"), reply.index("10:00 · ✅ Acierto"))
+        self.assertLess(reply.index("10:00"), reply.index("09:00 · ❌ Fallo"))
+        self.assertIn("La Granjita: 13 Mono", reply)
+        self.assertIn("Lotto Activo: 23 Cebra", reply)
+        self.assertNotIn("Internacional", reply)
+
+    def test_recent_results_handle_no_completed_turn(self):
+        release, _ = self.release("early", "P")
+        self.assertIn("No hay turnos completos", commands.recent_message(release, datetime(2026, 1, 1)))
+
+    def test_command_replies_only_to_linked_chat_and_acknowledges_update(self):
+        def update(update_id, chat_id=42, sender_id=42, chat_type="private", text="/ultimos"):
+            return {"update_id": update_id, "message": {
+                "chat": {"type": chat_type, "id": chat_id}, "from": {"id": sender_id}, "text": text,
+            }}
+
+        authorized = update(106, text="/ultimos@ExampleBot")
+        batch = [update(101, chat_id=21, sender_id=21), update(102, chat_type="group"),
+                 update(103, sender_id=21), update(104, text="/start"), update(105, text=None), authorized]
+        api = Mock(side_effect=[batch, {}, [authorized], []])
+        with patch("commands.recent_message", return_value="resumen") as recent:
+            offset = commands.poll_batch(api, 42, self.root, self.state, None)
+            self.assertEqual(offset, 107)
+            self.assertEqual(notify.read_json(self.state), {"offset": 107})
+            self.assertEqual(commands.poll_batch(api, 42, self.root, self.state, offset), 107)
+            self.assertIsNone(commands.poll_batch(api, 42, self.root, self.state, offset))
+            recent.assert_called_once()
+        self.assertEqual(notify.read_json(self.state), {})
+        get_calls = [call.kwargs for call in api.call_args_list if call.args == ("getUpdates",)]
+        self.assertEqual([c.get("offset") for c in get_calls], [None, 107, 107])
+        send_calls = [call.kwargs for call in api.call_args_list if call.args == ("sendMessage",)]
+        self.assertEqual(send_calls, [{"chat_id": 42, "text": "resumen"}])
+
+    def test_command_menu_registration_preserves_other_commands(self):
+        old = {"command": "ayuda", "description": "Ayuda"}
+        stale = {"command": "ultimos", "description": "Antiguo"}
+        api = Mock(side_effect=[[old, stale], True])
+        commands.register_command(api, 42)
+        self.assertEqual(api.call_args.args, ("setMyCommands",))
+        self.assertEqual(api.call_args.kwargs, {
+            "scope": {"type": "chat", "chat_id": 42}, "commands": [old, commands.COMMAND],
+        })
 
 
 if __name__ == "__main__":

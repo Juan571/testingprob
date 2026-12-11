@@ -1,0 +1,16 @@
+[Unit]
+Description=Atiende el comando privado /ultimos del bot de V7
+ConditionPathExists=%h/.config/testingprob-telegram-v7/telegram.json
+
+[Service]
+Type=exec
+ExecStart=/data/workspace/testingprob/.venv/bin/python -B /data/workspace/testingprob/instabox-telegram-v7/ops/instabox-telegram-v7/commands.py run
+Restart=on-failure
+RestartSec=15s
+StateDirectory=testingprob-telegram-v7-commands
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

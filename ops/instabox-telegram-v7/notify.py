@@ -35,6 +35,18 @@ ANIMALS = (
 NUMBERS = {name: index for index, name in enumerate(ANIMALS)}
 
 
+def animal_label(animal):
+    return f"{NUMBERS[animal]:02d} {animal.capitalize()}"
+
+
+@dataclass(frozen=True)
+class CompletedTurn:
+    when: datetime
+    winners: dict[str, str]
+    top: tuple[str, ...]
+    hit: bool
+
+
 @dataclass(frozen=True)
 class Snapshot:
     turn: datetime
@@ -45,12 +57,9 @@ class Snapshot:
     forecast: tuple[str, ...]
 
     def message(self):
-        def label(animal):
-            return f"{NUMBERS[animal]:02d} {animal.capitalize()}"
-
-        real = "\n".join(f"• {name}: {label(self.winners[key])}" for key, name in LOTTERIES.items())
-        previous = ", ".join(map(label, self.previous))
-        forecast = "\n".join(f"{rank}. {label(animal)}" for rank, animal in enumerate(self.forecast, 1))
+        real = "\n".join(f"• {name}: {animal_label(self.winners[key])}" for key, name in LOTTERIES.items())
+        previous = ", ".join(map(animal_label, self.previous))
+        forecast = "\n".join(f"{rank}. {animal_label(animal)}" for rank, animal in enumerate(self.forecast, 1))
         return (
             f"⚠️ V7 · {self.streak} fallos consecutivos en el Top 10\n\n"
             f"Último turno: {self.turn:%d/%m/%Y %H:%M} (Caracas)\n"
@@ -88,14 +97,12 @@ def valid_top(animals):
     return len(animals) == 10 and len(set(animals)) == 10 and all(a in NUMBERS for a in animals)
 
 
-def read_snapshot(release):
-    output = release / "v7_output"
-    turns = {datetime.fromisoformat(row["datetime"]): row for row in csv_rows(output / "backtest.csv")}
+def read_turns(release):
+    turns = {datetime.fromisoformat(row["datetime"]): row
+             for row in csv_rows(release / "v7_output" / "backtest.csv")}
     if not turns:
         raise ValueError("El backtest de V7 está vacío.")
     ordered = sorted(turns)
-    hours = sorted({turn.time() for turn in ordered})
-    latest = ordered[-1]
     earliest = ordered[0].date().isoformat()
     results = defaultdict(lambda: defaultdict(set))
     for row in csv_rows(release / "resultados.csv"):
@@ -107,16 +114,11 @@ def read_snapshot(release):
             animal = row["animal"].strip().lower()
             results[turn][lottery].add("cebra" if animal == "zebra" else animal)
 
-    streak = 0
-    previous = tuple(turns[latest]["top10"].split(","))
-    winners = {}
-    later = None
-    for turn in reversed(ordered):
-        if later is not None and following_turn(turn, hours) != later:
-            break  # No unir tramos separados por un turno sin resultado.
+    complete = {}
+    for turn in ordered:
         draws = results.get(turn, {})
         if draws.keys() != LOTTERIES.keys() or any(len(names) != 1 for names in draws.values()):
-            break  # Esperar a las dos loterías y no contar datos en conflicto.
+            continue  # Esperar a las dos loterías y no contar datos en conflicto.
         actual = {lottery: next(iter(names)) for lottery, names in draws.items()}
         row = turns[turn]
         top = tuple(row["top10"].split(","))
@@ -124,13 +126,27 @@ def read_snapshot(release):
         if (not valid_top(top) or any(animal not in NUMBERS for animal in actual.values())
                 or set(actual.values()) != set(row["real_animals"].split(","))
                 or row["hit"].strip().lower() != str(hit).lower()):
-            break
-        if turn == latest:
-            winners = actual
-        if hit:
+            continue
+        complete[turn] = CompletedTurn(turn, actual, top, hit)
+    return ordered, complete
+
+
+def read_snapshot(release):
+    output = release / "v7_output"
+    ordered, complete = read_turns(release)
+    latest = ordered[-1]
+    hours = sorted({turn.time() for turn in ordered})
+    streak = 0
+    later = None
+    for turn in reversed(ordered):
+        if later is not None and following_turn(turn, hours) != later:
+            break  # No unir tramos separados por un turno sin resultado.
+        row = complete.get(turn)
+        if row is None or row.hit:
             break
         streak += 1
         later = turn
+    previous = complete.get(latest)
 
     forecast_rows = sorted(csv_rows(output / "prob-animal-next-turn.csv"), key=lambda row: int(row["rank"]))[:10]
     next_turn = following_turn(latest, hours)
@@ -138,7 +154,8 @@ def read_snapshot(release):
     if (not valid_top(forecast) or [int(row["rank"]) for row in forecast_rows] != list(range(1, 11))
             or any(datetime.fromisoformat(row["datetime"]) != next_turn for row in forecast_rows)):
         raise ValueError("El Top 10 no corresponde al próximo turno esperado de V7.")
-    return Snapshot(latest, streak, winners, previous, next_turn, forecast)
+    return Snapshot(latest, streak, previous.winners if previous else {},
+                    previous.top if previous else (), next_turn, forecast)
 
 
 def read_json(path):
@@ -166,7 +183,7 @@ class TelegramRejected(TelegramError):
     """Telegram confirmó que no aceptó la solicitud; permite reintentar."""
 
 
-def telegram(token, method, **payload):
+def telegram(token, method, *, request_timeout=12, **payload):
     if not re.fullmatch(r"\d+:[A-Za-z0-9_-]+", token):
         raise ValueError("Formato de token inválido.")
     request = Request(
@@ -176,7 +193,7 @@ def telegram(token, method, **payload):
         method="POST",
     )
     try:
-        with urlopen(request, timeout=12) as response:
+        with urlopen(request, timeout=request_timeout) as response:
             result = json.load(response)
     except HTTPError as exc:
         error = TelegramRejected if 400 <= exc.code < 500 else TelegramError
