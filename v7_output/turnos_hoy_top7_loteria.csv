@@ -2,3 +2,9 @@
 2026-12-11 08:00:00,2026-12-11,08:00,MISS,"rana,zorro,gallo,iguana,delfin,mono,cochino,alacran,jirafa,gato,camello,lapa,venado,leon","ballena,caiman",
 2026-12-11 09:00:00,2026-12-11,09:00,HIT,"zorro,carnero,vaca,rana,cochino,gato,gallo,iguana,mono,ciempies,camello,alacran,venado,aguila","mono,zorro","mono,zorro"
 2026-12-11 10:00:00,2026-12-11,10:00,MISS,"carnero,gallo,rana,alacran,cochino,ciempies,vaca,camello,gato,lapa,iguana,elefante,venado,delfin","pescado,toro",
+2026-12-11 11:00:00,2026-12-11,11:00,HIT,"rana,gallo,alacran,iguana,delfin,gato,cochino,lapa,camello,cebra,zamuro,jirafa,leon,chivo","gato,iguana","gato,iguana"
+2026-12-11 12:00:00,2026-12-11,12:00,MISS,"alacran,carnero,rana,venado,gallo,ciempies,vaca,delfin,cochino,camello,lapa,zamuro,jirafa,chivo","gallina,toro",
+2026-12-11 13:00:00,2026-12-11,13:00,HIT,"alacran,rana,camello,cochino,venado,delfin,aguila,cebra,gallo,chivo,lapa,jirafa,zamuro,leon","culebra,jirafa",jirafa
+2026-12-11 14:00:00,2026-12-11,14:00,MISS,"carnero,alacran,cochino,gallo,delfin,rana,vaca,camello,cebra,leon,aguila,chivo,ciempies,paloma","burro,mono",
+2026-12-11 15:00:00,2026-12-11,15:00,HIT,"carnero,alacran,rana,vaca,venado,cebra,delfin,camello,cochino,gallo,lapa,ciempies,aguila,elefante","ballena,carnero",carnero
+2026-12-11 16:00:00,2026-12-11,16:00,HIT,"alacran,venado,cochino,cebra,gallo,chivo,camello,rana,ciempies,lapa,zamuro,elefante,perico,aguila","venado,zamuro","venado,zamuro"
