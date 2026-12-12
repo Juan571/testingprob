@@ -1,4 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-11 08:00:00,2026-12-11,08:00,MISS,"zorro,mono,rana,gallo,cochino,iguana,gato,delfin,camello,venado","ballena,caiman",,zorro,0.028246550429043716
-2026-12-11 09:00:00,2026-12-11,09:00,HIT,"zorro,carnero,cochino,rana,vaca,mono,iguana,gallo,gato,ciempies","mono,zorro","mono,zorro",zorro,0.02799042323066488
-2026-12-11 10:00:00,2026-12-11,10:00,MISS,"carnero,alacran,gato,rana,gallo,vaca,cochino,ciempies,delfin,camello","pescado,toro",,carnero,0.02825206396951335
+﻿
