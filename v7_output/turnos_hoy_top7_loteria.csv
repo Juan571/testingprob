@@ -1,1 +1,13 @@
-﻿
+﻿datetime,date,time,status,top_list,real_animals,hit_animals
+2026-12-12 08:00:00,2026-12-12,08:00,HIT,"chivo,cebra,caiman,vaca,camello,perico,rana,ardilla,elefante,cochino,ciempies,lapa,tigre,aguila","iguana,perico",perico
+2026-12-12 09:00:00,2026-12-12,09:00,MISS,"chivo,oso,camello,cochino,caiman,tigre,toro,lapa,zorro,gallo,ardilla,vaca,delfin,elefante","carnero,perico",
+2026-12-12 10:00:00,2026-12-12,10:00,MISS,"ardilla,oso,cebra,camello,caiman,chivo,pescado,lapa,zorro,gallo,vaca,cochino,gallina,gato","carnero,elefante",
+2026-12-12 11:00:00,2026-12-12,11:00,HIT,"oso,chivo,cebra,cochino,zorro,ardilla,pescado,rana,lapa,gallo,vaca,gato,tigre,caballo","ardilla,lapa","ardilla,lapa"
+2026-12-12 12:00:00,2026-12-12,12:00,HIT,"toro,oso,chivo,cebra,zorro,rana,gato,delfin,vaca,gallo,tigre,camello,mono,caiman","gallo,gato","gallo,gato"
+2026-12-12 13:00:00,2026-12-12,13:00,MISS,"toro,caiman,oso,chivo,cebra,rana,zorro,alacran,pescado,gallina,delfin,vaca,aguila,jirafa","burro,tigre",
+2026-12-12 14:00:00,2026-12-12,14:00,MISS,"toro,oso,pescado,caiman,alacran,zorro,cebra,vaca,mono,rana,gallina,raton,delfin,culebra","gato,lapa",
+2026-12-12 15:00:00,2026-12-12,15:00,HIT,"toro,oso,zorro,pescado,alacran,cebra,chivo,gallina,mono,raton,vaca,ballena,rana,culebra","culebra,vaca","culebra,vaca"
+2026-12-12 16:00:00,2026-12-12,16:00,MISS,"pescado,caiman,cebra,oso,zorro,mono,rana,chivo,alacran,delfin,venado,raton,cochino,camello","ardilla,toro",
+2026-12-12 17:00:00,2026-12-12,17:00,HIT,"caiman,oso,ballena,alacran,rana,raton,chivo,mono,zorro,gallina,cebra,camello,delfin,jirafa","camello,iguana",camello
+2026-12-12 18:00:00,2026-12-12,18:00,HIT,"oso,caiman,alacran,ballena,rana,jirafa,chivo,raton,venado,zorro,mono,pescado,delfin,zamuro","cochino,zorro",zorro
+2026-12-12 19:00:00,2026-12-12,19:00,MISS,"ballena,alacran,pescado,caiman,mono,cebra,rana,raton,venado,jirafa,perico,zamuro,delfin,caballo","gallina,zorro",
