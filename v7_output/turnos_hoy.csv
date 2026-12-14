@@ -1,3 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-13 08:00:00,2026-12-13,08:00,MISS,"ballena,alacran,caiman,raton,cebra,venado,chivo,pescado,jirafa,mono","ardilla,perico",,ballena,0.028699404926633712
-2026-12-13 09:00:00,2026-12-13,09:00,HIT,"ballena,caiman,alacran,mono,venado,oso,jirafa,chivo,cebra,zamuro","caiman,delfin",caiman,ballena,0.02894400663048787
+﻿
