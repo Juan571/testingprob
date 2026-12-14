@@ -3,3 +3,4 @@
 2026-12-14 09:00:00,2026-12-14,09:00,MISS,"toro,iguana,carnero,gato,alacran,ballena,jirafa,camello,tigre,zorro,gallina,zamuro,pavo,cebra","aguila,mono",
 2026-12-14 10:00:00,2026-12-14,10:00,HIT,"toro,carnero,iguana,gato,ballena,alacran,camello,gallina,zorro,delfin,pescado,jirafa,pavo,rana","ballena,lapa",ballena
 2026-12-14 11:00:00,2026-12-14,11:00,HIT,"toro,iguana,carnero,zorro,gato,tigre,pavo,alacran,gallina,camello,cebra,pescado,jirafa,raton","culebra,pavo",pavo
+2026-12-14 12:00:00,2026-12-14,12:00,HIT,"toro,tigre,gato,iguana,alacran,carnero,zorro,cebra,pescado,gallina,camello,delfin,vaca,raton","elefante,vaca",vaca
