@@ -1,1 +1,12 @@
-﻿
+﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
+2026-12-14 08:00:00,2026-12-14,08:00,HIT,"perico,carnero,toro,ballena,ardilla,iguana,alacran,pavo,gato,cebra","ardilla,perico","ardilla,perico",perico,0.028328252876136863
+2026-12-14 09:00:00,2026-12-14,09:00,MISS,"toro,carnero,iguana,ballena,alacran,gato,camello,tigre,jirafa,zorro","aguila,mono",,toro,0.028419565578780722
+2026-12-14 10:00:00,2026-12-14,10:00,HIT,"toro,carnero,gato,alacran,ballena,iguana,camello,gallina,zorro,pescado","ballena,lapa",ballena,toro,0.028461381391160268
+2026-12-14 11:00:00,2026-12-14,11:00,MISS,"toro,iguana,carnero,gato,alacran,tigre,zorro,gallina,camello,jirafa","culebra,pavo",,toro,0.028556816609504432
+2026-12-14 12:00:00,2026-12-14,12:00,MISS,"toro,iguana,tigre,gato,zorro,alacran,carnero,delfin,gallina,cebra","elefante,vaca",,toro,0.028741293666225146
+2026-12-14 13:00:00,2026-12-14,13:00,MISS,"tigre,gato,iguana,zorro,delfin,alacran,carnero,camello,pescado,cebra","burro,venado",,tigre,0.02845162200463248
+2026-12-14 14:00:00,2026-12-14,14:00,MISS,"tigre,toro,zorro,iguana,delfin,gato,carnero,gallina,alacran,raton","cebra,ciempies",,tigre,0.028468361334428652
+2026-12-14 15:00:00,2026-12-14,15:00,HIT,"tigre,zorro,delfin,gato,gallina,carnero,ardilla,toro,oso,raton","pescado,toro",toro,tigre,0.028305185930469854
+2026-12-14 16:00:00,2026-12-14,16:00,MISS,"iguana,delfin,tigre,zorro,gallina,gallo,gato,camello,raton,perico","ballena,caiman",,iguana,0.02862994698775852
+2026-12-14 17:00:00,2026-12-14,17:00,HIT,"iguana,zorro,tigre,ardilla,gallina,oso,carnero,perico,gallo,gato","gato,raton",gato,iguana,0.028634481706612445
+2026-12-14 18:00:00,2026-12-14,18:00,HIT,"iguana,delfin,zorro,oso,ardilla,gallo,gallina,carnero,camello,mono","camello,iguana","camello,iguana",iguana,0.028671055595367496
