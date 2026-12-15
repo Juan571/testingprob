@@ -6,3 +6,4 @@
 2026-12-15 12:00:00,2026-12-15,12:00,MISS,"lapa,gallo,ardilla,oso,delfin,mono,carnero,culebra,zorro,cochino,pavo,toro,jirafa,perico","paloma,pescado",
 2026-12-15 13:00:00,2026-12-15,13:00,HIT,"gallo,lapa,culebra,perico,elefante,carnero,delfin,cochino,toro,pavo,ardilla,alacran,iguana,jirafa","jirafa,mono",jirafa
 2026-12-15 14:00:00,2026-12-15,14:00,MISS,"gallo,ardilla,lapa,perico,elefante,carnero,cochino,delfin,oso,ballena,zorro,toro,aguila,pavo","culebra,iguana",
+2026-12-15 15:00:00,2026-12-15,15:00,HIT,"gallo,lapa,elefante,ardilla,perico,carnero,oso,delfin,cochino,venado,zamuro,zorro,pavo,alacran","camello,gallo",gallo
