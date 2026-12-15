@@ -1,3 +1,4 @@
 ﻿datetime,date,time,status,top_list,real_animals,hit_animals
 2026-12-15 08:00:00,2026-12-15,08:00,HIT,"delfin,ardilla,tigre,oso,perico,mono,lapa,carnero,gallo,venado,chivo,culebra,zamuro,jirafa","vaca,venado",venado
 2026-12-15 09:00:00,2026-12-15,09:00,HIT,"delfin,tigre,ardilla,perico,gallo,oso,carnero,mono,zorro,lapa,culebra,chivo,cochino,elefante","burro,chivo",chivo
+2026-12-15 10:00:00,2026-12-15,10:00,MISS,"delfin,lapa,ardilla,zorro,tigre,gallo,carnero,mono,oso,perico,culebra,elefante,jirafa,leon","caiman,rana",
