@@ -2,3 +2,8 @@
 2026-12-17 08:00:00,2026-12-17,08:00,HIT,"iguana,delfin,tigre,jirafa,oso,mono,pescado,ciempies,raton,gallina,rana,caiman,lapa,ballena","cebra,jirafa",jirafa
 2026-12-17 09:00:00,2026-12-17,09:00,HIT,"delfin,chivo,caiman,ballena,lapa,mono,tigre,oso,pescado,aguila,ciempies,raton,rana,caballo","ballena,culebra",ballena
 2026-12-17 10:00:00,2026-12-17,10:00,MISS,"iguana,caiman,oso,pescado,raton,chivo,tigre,mono,camello,lapa,ardilla,aguila,ciempies,carnero","gallina,vaca",
+2026-12-17 11:00:00,2026-12-17,11:00,HIT,"delfin,mono,raton,tigre,oso,lapa,rana,chivo,caiman,pescado,ciempies,cochino,carnero,camello","aguila,camello",camello
+2026-12-17 12:00:00,2026-12-17,12:00,MISS,"iguana,oso,delfin,mono,lapa,rana,pescado,cochino,chivo,caiman,toro,ciempies,venado,ardilla","raton,tigre",
+2026-12-17 13:00:00,2026-12-17,13:00,HIT,"iguana,oso,caiman,mono,lapa,toro,pescado,chivo,delfin,ciempies,cochino,rana,ardilla,caballo","ardilla,elefante",ardilla
+2026-12-17 14:00:00,2026-12-17,14:00,MISS,"iguana,oso,mono,venado,ciempies,chivo,gallo,delfin,toro,carnero,perico,alacran,rana,cochino",tigre,
+2026-12-17 15:00:00,2026-12-17,15:00,HIT,"iguana,caiman,mono,lapa,oso,chivo,caballo,gallo,ciempies,delfin,perico,toro,rana,venado","gallina,rana",rana
