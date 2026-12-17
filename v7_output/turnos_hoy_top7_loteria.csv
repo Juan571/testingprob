@@ -6,3 +6,4 @@
 2026-12-17 12:00:00,2026-12-17,12:00,MISS,"iguana,oso,delfin,mono,lapa,rana,pescado,cochino,chivo,caiman,toro,ciempies,venado,ardilla","raton,tigre",
 2026-12-17 13:00:00,2026-12-17,13:00,HIT,"iguana,oso,caiman,mono,lapa,toro,pescado,chivo,delfin,ciempies,cochino,rana,ardilla,caballo","ardilla,elefante",ardilla
 2026-12-17 14:00:00,2026-12-17,14:00,MISS,"iguana,oso,mono,venado,ciempies,chivo,gallo,delfin,toro,carnero,perico,alacran,rana,cochino",tigre,
+2026-12-17 15:00:00,2026-12-17,15:00,HIT,"iguana,caiman,mono,lapa,oso,chivo,caballo,gallo,ciempies,delfin,perico,toro,rana,venado","gallina,rana",rana
