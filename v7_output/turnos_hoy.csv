@@ -1,13 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-16 08:00:00,2026-12-16,08:00,MISS,"venado,ardilla,lapa,vaca,caiman,pavo,carnero,cebra,oso,gato","elefante,gallo",,venado,0.02845280903557077
-2026-12-16 09:00:00,2026-12-16,09:00,MISS,"lapa,ardilla,perico,venado,vaca,pavo,oso,gato,toro,ciempies","culebra,leon",,lapa,0.028478024844045487
-2026-12-16 10:00:00,2026-12-16,10:00,HIT,"lapa,ardilla,perico,venado,vaca,caiman,carnero,gato,ciempies,toro","camello,perico",perico,lapa,0.028445147378128668
-2026-12-16 11:00:00,2026-12-16,11:00,HIT,"lapa,venado,vaca,caiman,ardilla,carnero,ciempies,gato,toro,oso","ardilla,vaca","ardilla,vaca",lapa,0.028447604300775545
-2026-12-16 12:00:00,2026-12-16,12:00,HIT,"venado,caiman,gato,tigre,oso,ciempies,cebra,pavo,carnero,chivo","caiman,paloma",caiman,venado,0.02849748288428504
-2026-12-16 13:00:00,2026-12-16,13:00,MISS,"venado,gato,toro,ciempies,tigre,cebra,gallina,chivo,burro,oso","culebra,paloma",,venado,0.02839321125076197
-2026-12-16 14:00:00,2026-12-16,14:00,MISS,"venado,tigre,gato,ciempies,lapa,toro,oso,burro,gallina,cochino","elefante,pavo",,venado,0.02830188231646088
-2026-12-16 15:00:00,2026-12-16,15:00,MISS,"venado,tigre,gato,ciempies,iguana,toro,lapa,gallina,chivo,mono","burro,vaca",,venado,0.028096712758621578
-2026-12-16 16:00:00,2026-12-16,16:00,HIT,"venado,iguana,tigre,pescado,lapa,gato,cochino,mono,delfin,ciempies","venado,zorro",venado,venado,0.028227001969516163
-2026-12-16 17:00:00,2026-12-16,17:00,HIT,"iguana,ciempies,mono,chivo,lapa,tigre,gato,delfin,cochino,raton","cebra,gato",gato,iguana,0.028244903528040814
-2026-12-16 18:00:00,2026-12-16,18:00,MISS,"delfin,chivo,ciempies,mono,oso,toro,lapa,gallina,raton,cochino","gallo,vaca",,delfin,0.02777738695326696
-2026-12-16 19:00:00,2026-12-16,19:00,MISS,"iguana,delfin,mono,chivo,tigre,ciempies,oso,pescado,lapa,rana","burro,perro",,iguana,0.028663557076945526
+﻿
