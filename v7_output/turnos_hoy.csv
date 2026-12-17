@@ -1,13 +1,8 @@
 ﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-15 08:00:00,2026-12-15,08:00,HIT,"delfin,ardilla,tigre,oso,perico,mono,lapa,carnero,gallo,venado","vaca,venado",venado,delfin,0.028765308109127925
-2026-12-15 09:00:00,2026-12-15,09:00,MISS,"delfin,tigre,ardilla,lapa,perico,mono,gallo,oso,zorro,carnero","burro,chivo",,delfin,0.028782424991715974
-2026-12-15 10:00:00,2026-12-15,10:00,MISS,"delfin,tigre,lapa,ardilla,gallo,mono,carnero,perico,oso,culebra","caiman,rana",,delfin,0.028684595730872165
-2026-12-15 11:00:00,2026-12-15,11:00,HIT,"delfin,mono,gallo,tigre,culebra,carnero,oso,zorro,ardilla,cochino","raton,tigre",tigre,delfin,0.028471479326978546
-2026-12-15 12:00:00,2026-12-15,12:00,MISS,"lapa,gallo,ardilla,culebra,oso,delfin,mono,carnero,zorro,cochino","paloma,pescado",,lapa,0.0284097372873041
-2026-12-15 13:00:00,2026-12-15,13:00,MISS,"lapa,culebra,gallo,perico,elefante,carnero,delfin,cochino,toro,pavo","jirafa,mono",,lapa,0.028479800904598587
-2026-12-15 14:00:00,2026-12-15,14:00,MISS,"gallo,lapa,perico,ardilla,elefante,carnero,delfin,oso,cochino,zorro","culebra,iguana",,gallo,0.028477906093996735
-2026-12-15 15:00:00,2026-12-15,15:00,HIT,"lapa,gallo,ardilla,elefante,perico,carnero,oso,delfin,cochino,zorro","camello,gallo",gallo,lapa,0.028409039862310897
-2026-12-15 16:00:00,2026-12-15,16:00,HIT,"lapa,ardilla,perico,elefante,carnero,delfin,ballena,venado,zorro,aguila","iguana,zorro",zorro,lapa,0.02846619303983755
-2026-12-15 17:00:00,2026-12-15,17:00,HIT,"lapa,ardilla,perico,carnero,ballena,elefante,venado,delfin,cochino,pavo","burro,delfin",delfin,lapa,0.02872068595111561
-2026-12-15 18:00:00,2026-12-15,18:00,MISS,"lapa,ardilla,perico,venado,elefante,cochino,caiman,toro,oso,aguila","ballena,caballo",,lapa,0.028710813068537767
-2026-12-15 19:00:00,2026-12-15,19:00,MISS,"ardilla,lapa,perico,venado,elefante,caiman,cochino,vaca,pavo,cebra","culebra,raton",,ardilla,0.028342039186270394
+2026-12-17 08:00:00,2026-12-17,08:00,MISS,"iguana,tigre,delfin,mono,gallina,ciempies,oso,lapa,raton,pescado","cebra,jirafa",,iguana,0.02804243354008199
+2026-12-17 09:00:00,2026-12-17,09:00,HIT,"delfin,tigre,mono,chivo,caiman,lapa,ballena,oso,raton,pescado","ballena,culebra",ballena,delfin,0.02810953899291937
+2026-12-17 10:00:00,2026-12-17,10:00,MISS,"iguana,pescado,mono,tigre,chivo,lapa,raton,caiman,ciempies,oso","gallina,vaca",,iguana,0.028058248749116773
+2026-12-17 11:00:00,2026-12-17,11:00,MISS,"delfin,mono,tigre,caiman,raton,lapa,oso,pescado,rana,ciempies","aguila,camello",,delfin,0.028290366387377204
+2026-12-17 12:00:00,2026-12-17,12:00,MISS,"iguana,mono,delfin,oso,pescado,lapa,chivo,caiman,ciempies,toro","raton,tigre",,iguana,0.02830187634595573
+2026-12-17 13:00:00,2026-12-17,13:00,MISS,"iguana,mono,caiman,chivo,delfin,lapa,pescado,oso,ciempies,toro","ardilla,elefante",,iguana,0.028280037835260795
+2026-12-17 14:00:00,2026-12-17,14:00,MISS,"mono,iguana,oso,delfin,venado,gallo,perico,chivo,ciempies,rana",tigre,,mono,0.028093714086938722
