@@ -1,1 +1,4 @@
-﻿
+﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
+2026-12-17 08:00:00,2026-12-17,08:00,MISS,"iguana,tigre,delfin,mono,gallina,ciempies,oso,lapa,raton,pescado","cebra,jirafa",,iguana,0.02804243354008199
+2026-12-17 09:00:00,2026-12-17,09:00,HIT,"delfin,tigre,mono,chivo,caiman,lapa,ballena,oso,raton,pescado","ballena,culebra",ballena,delfin,0.02810953899291937
+2026-12-17 10:00:00,2026-12-17,10:00,MISS,"iguana,pescado,mono,tigre,chivo,lapa,raton,caiman,ciempies,oso","gallina,vaca",,iguana,0.028058248749116773

@@ -1,1 +1,4 @@
-﻿
+﻿datetime,date,time,status,top_list,real_animals,hit_animals
+2026-12-17 08:00:00,2026-12-17,08:00,HIT,"iguana,delfin,tigre,jirafa,oso,mono,pescado,ciempies,raton,gallina,rana,caiman,lapa,ballena","cebra,jirafa",jirafa
+2026-12-17 09:00:00,2026-12-17,09:00,HIT,"delfin,chivo,caiman,ballena,lapa,mono,tigre,oso,pescado,aguila,ciempies,raton,rana,caballo","ballena,culebra",ballena
+2026-12-17 10:00:00,2026-12-17,10:00,MISS,"iguana,caiman,oso,pescado,raton,chivo,tigre,mono,camello,lapa,ardilla,aguila,ciempies,carnero","gallina,vaca",
