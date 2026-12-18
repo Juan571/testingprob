@@ -1,2 +1,8 @@
 ﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
 2026-12-18 08:00:00,2026-12-18,08:00,HIT,"venado,vaca,caiman,iguana,gallo,burro,paloma,pavo,zorro,ciempies","ciempies,pescado",ciempies,venado,0.028213412850896298
+2026-12-18 09:00:00,2026-12-18,09:00,MISS,"caiman,vaca,burro,paloma,iguana,gallo,camello,perico,pavo,ballena","venado,zorro",,caiman,0.028413875155223187
+2026-12-18 10:00:00,2026-12-18,10:00,MISS,"vaca,burro,caiman,camello,iguana,perico,pavo,ballena,gallo,lapa","ardilla,delfin",,vaca,0.02857389114852499
+2026-12-18 11:00:00,2026-12-18,11:00,HIT,"vaca,burro,paloma,caiman,iguana,gallo,camello,pavo,mono,perico","ciempies,paloma",paloma,vaca,0.028779875338537944
+2026-12-18 12:00:00,2026-12-18,12:00,MISS,"vaca,burro,caiman,pavo,gallo,iguana,ballena,camello,jirafa,raton","ardilla,paloma",,vaca,0.029001835593294868
+2026-12-18 13:00:00,2026-12-18,13:00,MISS,"vaca,burro,caiman,camello,iguana,gallo,raton,gato,pavo,ballena",jirafa,,vaca,0.028610695685205002
+2026-12-18 14:00:00,2026-12-18,14:00,MISS,"vaca,burro,gallo,camello,raton,tigre,ballena,gato,iguana,caiman","chivo,toro",,vaca,0.029105201077582007
