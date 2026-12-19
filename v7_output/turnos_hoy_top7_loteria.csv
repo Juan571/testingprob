@@ -6,3 +6,7 @@
 2026-12-19 12:00:00,2026-12-19,12:00,MISS,"culebra,zorro,cebra,delfin,pavo,caballo,ardilla,iguana,burro,aguila,gallina,pescado,paloma,oso","ballena,leon",
 2026-12-19 13:00:00,2026-12-19,13:00,HIT,"raton,cebra,paloma,zorro,iguana,ardilla,caballo,burro,gallina,cochino,culebra,pavo,pescado,ciempies","burro,venado",burro
 2026-12-19 14:00:00,2026-12-19,14:00,MISS,"culebra,zorro,ardilla,delfin,cebra,paloma,caballo,raton,mono,camello,gallina,ciempies,cochino,iguana","pescado,venado",
+2026-12-19 15:00:00,2026-12-19,15:00,HIT,"culebra,paloma,delfin,cebra,caballo,iguana,zorro,gallina,chivo,cochino,raton,camello,tigre,pavo","cebra,gallina","cebra,gallina"
+2026-12-19 16:00:00,2026-12-19,16:00,HIT,"culebra,delfin,ardilla,paloma,rana,caballo,chivo,ciempies,cochino,raton,toro,perico,tigre,aguila","perico,raton","perico,raton"
+2026-12-19 17:00:00,2026-12-19,17:00,MISS,"ardilla,delfin,culebra,paloma,zorro,ciempies,camello,caballo,chivo,vaca,cochino,tigre,jirafa,gato","alacran,rana",
+2026-12-19 18:00:00,2026-12-19,18:00,HIT,"ardilla,zorro,delfin,culebra,paloma,chivo,jirafa,tigre,vaca,camello,elefante,caballo,toro,zamuro",toro,toro
