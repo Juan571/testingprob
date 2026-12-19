@@ -1,1 +1,4 @@
-﻿
+﻿datetime,date,time,status,top_list,real_animals,hit_animals
+2026-12-19 08:00:00,2026-12-19,08:00,HIT,"vaca,culebra,gallina,burro,cebra,iguana,caiman,raton,mono,venado,delfin,caballo,zorro,cochino","leon,vaca",vaca
+2026-12-19 09:00:00,2026-12-19,09:00,MISS,"elefante,burro,culebra,cebra,caiman,caballo,iguana,raton,zorro,delfin,pavo,aguila,cochino,oso","carnero,gallo",
+2026-12-19 10:00:00,2026-12-19,10:00,MISS,"culebra,elefante,cebra,burro,raton,iguana,gallina,pescado,caballo,zorro,caiman,venado,aguila,ardilla","jirafa,perro",

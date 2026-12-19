@@ -1,1 +1,4 @@
-﻿
+﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
+2026-12-19 08:00:00,2026-12-19,08:00,HIT,"vaca,culebra,burro,cebra,iguana,raton,gallina,caiman,venado,zorro","leon,vaca",vaca,vaca,0.028730830450594283
+2026-12-19 09:00:00,2026-12-19,09:00,MISS,"culebra,elefante,burro,cebra,raton,caiman,iguana,delfin,caballo,zorro","carnero,gallo",,culebra,0.02852733488695467
+2026-12-19 10:00:00,2026-12-19,10:00,MISS,"culebra,elefante,burro,raton,gallina,cebra,iguana,caiman,caballo,zorro","jirafa,perro",,culebra,0.028537659481578964
