@@ -1,3 +1,8 @@
 ﻿datetime,date,time,status,top_list,real_animals,hit_animals
 2026-12-20 08:00:00,2026-12-20,08:00,HIT,"ardilla,culebra,paloma,jirafa,tigre,chivo,delfin,zorro,camello,elefante,zamuro,ballena,gallo,gato","culebra,zorro","culebra,zorro"
 2026-12-20 09:00:00,2026-12-20,09:00,MISS,"ardilla,tigre,vaca,chivo,ciempies,elefante,camello,delfin,leon,gallo,gato,paloma,aguila,caballo","alacran,perico",
+2026-12-20 10:00:00,2026-12-20,10:00,HIT,"ardilla,paloma,jirafa,vaca,tigre,chivo,elefante,camello,delfin,gallo,gato,zamuro,ballena,aguila","ciempies,elefante",elefante
+2026-12-20 11:00:00,2026-12-20,11:00,HIT,"jirafa,ardilla,paloma,tigre,vaca,chivo,gallo,delfin,camello,ballena,leon,caballo,perro,carnero","perro,rana",perro
+2026-12-20 12:00:00,2026-12-20,12:00,MISS,"jirafa,ardilla,paloma,tigre,chivo,camello,gallo,ballena,delfin,caiman,gato,burro,venado,cebra","aguila,alacran",
+2026-12-20 13:00:00,2026-12-20,13:00,HIT,"jirafa,ardilla,vaca,paloma,chivo,gallo,ballena,gato,camello,cebra,delfin,zamuro,tigre,caiman","ardilla,vaca","ardilla,vaca"
+2026-12-20 14:00:00,2026-12-20,14:00,HIT,"jirafa,tigre,ballena,gallo,chivo,paloma,leon,gato,venado,zamuro,delfin,camello,burro,carnero","lapa,leon",leon
