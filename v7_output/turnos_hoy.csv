@@ -1,13 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-19 08:00:00,2026-12-19,08:00,HIT,"vaca,culebra,burro,cebra,iguana,raton,gallina,caiman,venado,zorro","leon,vaca",vaca,vaca,0.028730830450594283
-2026-12-19 09:00:00,2026-12-19,09:00,MISS,"culebra,elefante,burro,cebra,raton,caiman,iguana,delfin,caballo,zorro","carnero,gallo",,culebra,0.02852733488695467
-2026-12-19 10:00:00,2026-12-19,10:00,MISS,"culebra,elefante,burro,raton,gallina,cebra,iguana,caiman,caballo,zorro","jirafa,perro",,culebra,0.028537659481578964
-2026-12-19 11:00:00,2026-12-19,11:00,HIT,"elefante,burro,raton,delfin,cebra,iguana,gallina,zorro,caiman,caballo","caiman,elefante","caiman,elefante",elefante,0.02813807253470957
-2026-12-19 12:00:00,2026-12-19,12:00,MISS,"culebra,cebra,delfin,zorro,ardilla,burro,iguana,venado,aguila,paloma","ballena,leon",,culebra,0.028414110198624436
-2026-12-19 13:00:00,2026-12-19,13:00,HIT,"raton,cebra,ardilla,zorro,iguana,burro,gallina,paloma,caballo,venado","burro,venado","burro,venado",raton,0.02810300937564527
-2026-12-19 14:00:00,2026-12-19,14:00,MISS,"culebra,delfin,ardilla,zorro,paloma,cebra,caballo,gallina,cochino,raton","pescado,venado",,culebra,0.028556859309110085
-2026-12-19 15:00:00,2026-12-19,15:00,HIT,"culebra,delfin,paloma,cebra,zorro,caballo,gallina,iguana,chivo,rana","cebra,gallina","cebra,gallina",culebra,0.028477015760781255
-2026-12-19 16:00:00,2026-12-19,16:00,HIT,"culebra,delfin,ardilla,paloma,rana,caballo,ciempies,chivo,cochino,raton","perico,raton",raton,culebra,0.028726108559779175
-2026-12-19 17:00:00,2026-12-19,17:00,MISS,"ardilla,culebra,delfin,paloma,zorro,ciempies,camello,caballo,chivo,vaca","alacran,rana",,ardilla,0.028489042573689748
-2026-12-19 18:00:00,2026-12-19,18:00,MISS,"ardilla,culebra,paloma,delfin,zorro,chivo,tigre,jirafa,vaca,camello","lapa,toro",,ardilla,0.028409480592218272
-2026-12-19 19:00:00,2026-12-19,19:00,MISS,"paloma,culebra,delfin,chivo,zorro,tigre,elefante,jirafa,camello,caballo","iguana,toro",,paloma,0.028558525413350896
+﻿
