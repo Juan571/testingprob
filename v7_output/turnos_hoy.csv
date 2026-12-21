@@ -1,13 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-20 08:00:00,2026-12-20,08:00,HIT,"ardilla,culebra,paloma,jirafa,tigre,chivo,zorro,camello,elefante,delfin","culebra,zorro","culebra,zorro",ardilla,0.02873522003033043
-2026-12-20 09:00:00,2026-12-20,09:00,MISS,"ardilla,tigre,chivo,ciempies,camello,vaca,delfin,elefante,gallo,leon","alacran,perico",,ardilla,0.028682562717835994
-2026-12-20 10:00:00,2026-12-20,10:00,HIT,"ardilla,paloma,jirafa,tigre,vaca,camello,chivo,elefante,gallo,delfin","ciempies,elefante",elefante,ardilla,0.028833533731844344
-2026-12-20 11:00:00,2026-12-20,11:00,MISS,"jirafa,ardilla,paloma,tigre,vaca,chivo,delfin,camello,gallo,ballena","perro,rana",,jirafa,0.028583159362870512
-2026-12-20 12:00:00,2026-12-20,12:00,MISS,"jirafa,paloma,tigre,ardilla,chivo,camello,gallo,ballena,gato,delfin","aguila,alacran",,jirafa,0.028735899877192883
-2026-12-20 13:00:00,2026-12-20,13:00,HIT,"jirafa,ardilla,vaca,chivo,paloma,gallo,ballena,camello,gato,cebra","ardilla,vaca","ardilla,vaca",jirafa,0.028692235400493933
-2026-12-20 14:00:00,2026-12-20,14:00,HIT,"jirafa,tigre,gallo,chivo,ballena,paloma,leon,camello,gato,venado","lapa,leon",leon,jirafa,0.028920063252682777
-2026-12-20 15:00:00,2026-12-20,15:00,HIT,"chivo,gallo,ballena,jirafa,gato,venado,paloma,camello,cebra,zamuro","jirafa,oso",jirafa,chivo,0.02817874695848918
-2026-12-20 16:00:00,2026-12-20,16:00,MISS,"tigre,gallo,ballena,cebra,chivo,camello,zamuro,gato,burro,delfin","jirafa,raton",,tigre,0.028961814569311704
-2026-12-20 17:00:00,2026-12-20,17:00,HIT,"tigre,gallo,ballena,gato,cebra,camello,burro,zamuro,carnero,gallina","delfin,gallo",gallo,tigre,0.02871568100744148
-2026-12-20 18:00:00,2026-12-20,18:00,MISS,"tigre,venado,cebra,rana,zamuro,gallina,burro,gato,chivo,caiman","camello,elefante",,tigre,0.02892974350633625
-2026-12-20 19:00:00,2026-12-20,19:00,HIT,"tigre,rana,venado,gallina,ballena,pescado,chivo,carnero,burro,paloma","cebra,pescado",pescado,tigre,0.02830788230287157
+﻿
