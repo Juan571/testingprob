@@ -1,13 +1,1 @@
-﻿datetime,date,time,status,top_list,real_animals,hit_animals
-2026-12-21 08:00:00,2026-12-21,08:00,HIT,"tigre,rana,ballena,alacran,zamuro,chivo,gallina,burro,carnero,caiman,zorro,culebra,perico,vaca","jirafa,perico",perico
-2026-12-21 09:00:00,2026-12-21,09:00,HIT,"tigre,ballena,burro,caiman,carnero,zamuro,chivo,gallina,zorro,alacran,toro,paloma,caballo,cochino","tigre,vaca",tigre
-2026-12-21 10:00:00,2026-12-21,10:00,MISS,"rana,venado,carnero,alacran,chivo,caiman,ballena,ciempies,burro,zamuro,zorro,cochino,caballo,paloma","elefante,oso",
-2026-12-21 11:00:00,2026-12-21,11:00,HIT,"venado,rana,gallina,alacran,ballena,toro,culebra,iguana,ciempies,carnero,ardilla,burro,paloma,cochino","burro,toro","burro,toro"
-2026-12-21 12:00:00,2026-12-21,12:00,MISS,"venado,rana,zorro,alacran,ardilla,gallina,caiman,ballena,zamuro,iguana,leon,culebra,paloma,mono","ciempies,perro",
-2026-12-21 13:00:00,2026-12-21,13:00,MISS,"rana,venado,ballena,ardilla,gallina,zorro,leon,lapa,raton,chivo,iguana,paloma,caiman,caballo","burro,elefante",
-2026-12-21 14:00:00,2026-12-21,14:00,HIT,"venado,rana,alacran,zorro,gallina,ardilla,lapa,culebra,paloma,leon,carnero,iguana,caballo,ballena","culebra,lapa","culebra,lapa"
-2026-12-21 15:00:00,2026-12-21,15:00,HIT,"rana,alacran,venado,paloma,zorro,gallina,iguana,carnero,chivo,zamuro,caballo,leon,mono,gato","rana,toro",rana
-2026-12-21 16:00:00,2026-12-21,16:00,MISS,"alacran,venado,iguana,ardilla,zorro,gallina,zamuro,caiman,gallo,chivo,aguila,caballo,jirafa,raton",cebra,
-2026-12-21 17:00:00,2026-12-21,17:00,HIT,"alacran,zorro,ardilla,chivo,jirafa,perico,gallo,venado,paloma,carnero,leon,delfin,raton,gallina","chivo,oso",chivo
-2026-12-21 18:00:00,2026-12-21,18:00,HIT,"alacran,jirafa,ardilla,perico,zamuro,delfin,venado,gallo,leon,aguila,caiman,paloma,iguana,ballena","ciempies,perico",perico
-2026-12-21 19:00:00,2026-12-21,19:00,HIT,"jirafa,ardilla,venado,zorro,gallo,leon,delfin,pescado,paloma,iguana,caiman,zamuro,carnero,caballo","delfin,tigre",delfin
+﻿
