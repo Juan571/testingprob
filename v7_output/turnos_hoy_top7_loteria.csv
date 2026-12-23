@@ -9,3 +9,5 @@
 2026-12-22 15:00:00,2026-12-22,15:00,HIT,"jirafa,alacran,camello,rana,raton,elefante,toro,gallo,lapa,perro,tigre,perico,pescado,chivo","lapa,leon",lapa
 2026-12-22 16:00:00,2026-12-22,16:00,HIT,"jirafa,toro,gallo,elefante,raton,camello,pescado,zorro,cebra,perro,perico,venado,culebra,iguana","gato,toro",toro
 2026-12-22 17:00:00,2026-12-22,17:00,MISS,"jirafa,perico,gallo,elefante,camello,rana,alacran,cebra,raton,pescado,zorro,perro,iguana,venado","chivo,tigre",
+2026-12-22 18:00:00,2026-12-22,18:00,MISS,"elefante,jirafa,gallo,camello,rana,perico,cebra,pescado,oso,zorro,alacran,ciempies,raton,perro","burro,gato",
+2026-12-22 19:00:00,2026-12-22,19:00,HIT,"elefante,cebra,jirafa,rana,pescado,gallo,perro,oso,ciempies,alacran,perico,zorro,camello,raton","ciempies,toro",ciempies
