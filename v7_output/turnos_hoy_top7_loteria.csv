@@ -5,3 +5,7 @@
 2026-12-23 11:00:00,2026-12-23,11:00,HIT,"oso,cebra,perico,rana,jirafa,perro,alacran,gallo,raton,venado,caiman,pescado,lapa,ardilla","carnero,lapa",lapa
 2026-12-23 12:00:00,2026-12-23,12:00,HIT,"cebra,oso,jirafa,perico,venado,rana,perro,alacran,raton,pescado,gallo,vaca,mono,zorro","gato,zorro",zorro
 2026-12-23 13:00:00,2026-12-23,13:00,MISS,"cebra,perico,rana,ardilla,jirafa,iguana,alacran,raton,camello,venado,pescado,caiman,perro,gallo","ballena,zamuro",
+2026-12-23 14:00:00,2026-12-23,14:00,MISS,"oso,cebra,perico,rana,jirafa,vaca,venado,alacran,raton,ardilla,gallo,pescado,aguila,mono","leon,toro",
+2026-12-23 15:00:00,2026-12-23,15:00,HIT,"cebra,oso,perico,iguana,jirafa,venado,ardilla,raton,pescado,camello,aguila,caballo,gallo,perro","aguila,oso","aguila,oso"
+2026-12-23 16:00:00,2026-12-23,16:00,MISS,"cebra,perico,rana,ardilla,jirafa,gallo,vaca,perro,caiman,alacran,venado,camello,iguana,ciempies","oso,zorro",
+2026-12-23 17:00:00,2026-12-23,17:00,HIT,"cebra,perico,vaca,alacran,jirafa,ardilla,rana,raton,camello,ciempies,elefante,gallo,mono,iguana",rana,rana
