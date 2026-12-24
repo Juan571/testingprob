@@ -5,3 +5,8 @@
 2026-12-24 11:00:00,2026-12-24,11:00,HIT,"gato,vaca,burro,ciempies,jirafa,lapa,toro,gallina,alacran,ardilla,chivo,caballo,mono,cochino","ciempies,culebra",ciempies
 2026-12-24 12:00:00,2026-12-24,12:00,HIT,"burro,vaca,gato,lapa,leon,cebra,chivo,ardilla,gallina,gallo,caballo,caiman,pescado,perro","delfin,gato",gato
 2026-12-24 13:00:00,2026-12-24,13:00,MISS,"toro,lapa,burro,cebra,jirafa,gallina,chivo,vaca,ardilla,leon,pescado,mono,caiman,perro","elefante,perico",
+2026-12-24 14:00:00,2026-12-24,14:00,HIT,"toro,burro,leon,jirafa,lapa,vaca,chivo,gallina,ardilla,alacran,cebra,gallo,carnero,pescado","alacran,leon","alacran,leon"
+2026-12-24 15:00:00,2026-12-24,15:00,HIT,"lapa,toro,vaca,gallina,burro,chivo,cebra,jirafa,ardilla,gallo,caballo,paloma,carnero,zamuro","iguana,jirafa",jirafa
+2026-12-24 16:00:00,2026-12-24,16:00,HIT,"toro,burro,lapa,chivo,ardilla,gallo,tigre,zamuro,carnero,zorro,caballo,pescado,vaca,caiman","ballena,toro",toro
+2026-12-24 17:00:00,2026-12-24,17:00,HIT,"lapa,gallina,burro,chivo,cebra,tigre,gallo,ardilla,zamuro,zorro,caballo,pavo,oso,gato","ardilla,delfin",ardilla
+2026-12-24 18:00:00,2026-12-24,18:00,HIT,"burro,chivo,zorro,oso,gallina,tigre,gallo,cebra,vaca,pavo,caballo,zamuro,caiman,rana","tigre,venado",tigre
