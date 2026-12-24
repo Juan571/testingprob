@@ -1,13 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-23 08:00:00,2026-12-23,08:00,MISS,"elefante,cebra,jirafa,rana,perico,oso,venado,pescado,perro,zorro","delfin,pavo",,elefante,0.028681138154381926
-2026-12-23 09:00:00,2026-12-23,09:00,HIT,"elefante,jirafa,perico,cebra,rana,alacran,perro,venado,caiman,culebra","culebra,elefante","culebra,elefante",elefante,0.028751183918780523
-2026-12-23 10:00:00,2026-12-23,10:00,MISS,"cebra,oso,perico,rana,alacran,perro,pescado,ardilla,carnero,venado","delfin,gallina",,cebra,0.028247495107501106
-2026-12-23 11:00:00,2026-12-23,11:00,MISS,"oso,cebra,perico,jirafa,rana,perro,alacran,venado,gallo,raton","carnero,lapa",,oso,0.02828267716513791
-2026-12-23 12:00:00,2026-12-23,12:00,MISS,"cebra,oso,jirafa,perico,rana,venado,perro,alacran,raton,pescado","gato,zorro",,cebra,0.028378736011821528
-2026-12-23 13:00:00,2026-12-23,13:00,MISS,"cebra,rana,perico,jirafa,ardilla,alacran,venado,raton,perro,iguana","ballena,zamuro",,cebra,0.028414448247689395
-2026-12-23 14:00:00,2026-12-23,14:00,MISS,"cebra,oso,perico,rana,jirafa,alacran,venado,vaca,ardilla,raton","leon,toro",,cebra,0.028302024899480936
-2026-12-23 15:00:00,2026-12-23,15:00,HIT,"cebra,oso,perico,jirafa,venado,ardilla,iguana,raton,pescado,gallo","aguila,oso",oso,cebra,0.028415452679438905
-2026-12-23 16:00:00,2026-12-23,16:00,MISS,"cebra,rana,perico,ardilla,jirafa,vaca,alacran,gallo,venado,iguana","oso,zorro",,cebra,0.028519147695660156
-2026-12-23 17:00:00,2026-12-23,17:00,HIT,"cebra,perico,ardilla,alacran,jirafa,vaca,rana,raton,ciempies,iguana",rana,rana,cebra,0.028383331611759433
-2026-12-23 18:00:00,2026-12-23,18:00,HIT,"jirafa,alacran,vaca,ardilla,ciempies,cebra,elefante,tigre,raton,gallo","delfin,tigre",tigre,jirafa,0.0278492260023598
-2026-12-23 19:00:00,2026-12-23,19:00,HIT,"cebra,vaca,elefante,ardilla,perico,ciempies,jirafa,alacran,iguana,burro","elefante,raton",elefante,cebra,0.028008553316879396
+﻿
