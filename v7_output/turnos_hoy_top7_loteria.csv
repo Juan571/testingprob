@@ -1,13 +1,1 @@
-﻿datetime,date,time,status,top_list,real_animals,hit_animals
-2026-12-24 08:00:00,2026-12-24,08:00,MISS,"jirafa,vaca,cebra,ardilla,alacran,ciempies,venado,iguana,burro,gallina,camello,gato,lapa,pescado","perico,rana",
-2026-12-24 09:00:00,2026-12-24,09:00,HIT,"jirafa,ardilla,burro,vaca,cebra,ciempies,gato,alacran,lapa,gallina,caiman,caballo,gallo,iguana","iguana,venado",iguana
-2026-12-24 10:00:00,2026-12-24,10:00,HIT,"gato,burro,ciempies,vaca,ardilla,alacran,gallo,camello,culebra,perro,chivo,lapa,caballo,toro","camello,oso",camello
-2026-12-24 11:00:00,2026-12-24,11:00,HIT,"gato,vaca,burro,ciempies,jirafa,lapa,toro,gallina,alacran,ardilla,chivo,caballo,mono,cochino","ciempies,culebra",ciempies
-2026-12-24 12:00:00,2026-12-24,12:00,HIT,"burro,vaca,gato,lapa,leon,cebra,chivo,ardilla,gallina,gallo,caballo,caiman,pescado,perro","delfin,gato",gato
-2026-12-24 13:00:00,2026-12-24,13:00,MISS,"toro,lapa,burro,cebra,jirafa,gallina,chivo,vaca,ardilla,leon,pescado,mono,caiman,perro","elefante,perico",
-2026-12-24 14:00:00,2026-12-24,14:00,HIT,"toro,burro,leon,jirafa,lapa,vaca,chivo,gallina,ardilla,alacran,cebra,gallo,carnero,pescado","alacran,leon","alacran,leon"
-2026-12-24 15:00:00,2026-12-24,15:00,HIT,"lapa,toro,vaca,gallina,burro,chivo,cebra,jirafa,ardilla,gallo,caballo,paloma,carnero,zamuro","iguana,jirafa",jirafa
-2026-12-24 16:00:00,2026-12-24,16:00,HIT,"toro,burro,lapa,chivo,ardilla,gallo,tigre,zamuro,carnero,zorro,caballo,pescado,vaca,caiman","ballena,toro",toro
-2026-12-24 17:00:00,2026-12-24,17:00,HIT,"lapa,gallina,burro,chivo,cebra,tigre,gallo,ardilla,zamuro,zorro,caballo,pavo,oso,gato","ardilla,delfin",ardilla
-2026-12-24 18:00:00,2026-12-24,18:00,HIT,"burro,chivo,zorro,oso,gallina,tigre,gallo,cebra,vaca,pavo,caballo,zamuro,caiman,rana","tigre,venado",tigre
-2026-12-24 19:00:00,2026-12-24,19:00,HIT,"gallina,oso,cebra,lapa,zorro,burro,carnero,gallo,vaca,chivo,pavo,rana,elefante,mono","camello,gallo",gallo
+﻿
