@@ -1,1 +1,4 @@
-﻿
+﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
+2026-12-27 08:00:00,2026-12-27,08:00,HIT,"delfin,elefante,oso,gato,perico,tigre,leon,rana,gallina,camello","delfin,gallo",delfin,delfin,0.028720073715241993
+2026-12-27 09:00:00,2026-12-27,09:00,MISS,"elefante,gato,oso,perico,leon,tigre,rana,lapa,gallina,culebra",burro,,elefante,0.028347551437640617
+2026-12-27 10:00:00,2026-12-27,10:00,HIT,"gato,elefante,oso,perico,leon,camello,rana,ardilla,gallina,tigre","leon,zorro",leon,gato,0.028167206121363236
