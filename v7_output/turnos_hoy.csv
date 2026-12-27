@@ -8,3 +8,6 @@
 2026-12-26 14:00:00,2026-12-26,14:00,MISS,"oso,gato,delfin,leon,toro,ciempies,zamuro,lapa,burro,gallina","iguana,mono",,oso,0.028768531722096532
 2026-12-26 15:00:00,2026-12-26,15:00,HIT,"oso,elefante,gato,delfin,leon,toro,perico,lapa,chivo,burro","ballena,chivo",chivo,oso,0.02875889506455467
 2026-12-26 16:00:00,2026-12-26,16:00,MISS,"oso,gato,elefante,perico,toro,rana,lapa,ciempies,leon,aguila","paloma,venado",,oso,0.028799003838451253
+2026-12-26 17:00:00,2026-12-26,17:00,HIT,"oso,delfin,gato,elefante,perico,rana,ciempies,toro,gallina,lapa","ciempies,toro","ciempies,toro",oso,0.028651177969866957
+2026-12-26 18:00:00,2026-12-26,18:00,MISS,"delfin,oso,elefante,gato,perico,rana,tigre,leon,lapa,gallina",caballo,,delfin,0.028769266420607908
+2026-12-26 19:00:00,2026-12-26,19:00,MISS,"delfin,elefante,oso,perico,leon,rana,gallina,tigre,cebra,zamuro",ciempies,,delfin,0.028857397998421807
