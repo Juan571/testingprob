@@ -5,3 +5,9 @@
 2026-12-28 11:00:00,2026-12-28,11:00,HIT,"delfin,ballena,rana,raton,ciempies,venado,toro,perico,gallo,culebra","gallo,tigre",gallo,delfin,0.028527262874098402
 2026-12-28 12:00:00,2026-12-28,12:00,HIT,"ballena,delfin,zorro,venado,raton,rana,toro,ciempies,mono,perico","aguila,ciempies",ciempies,ballena,0.028536436610995353
 2026-12-28 13:00:00,2026-12-28,13:00,MISS,"ballena,venado,delfin,rana,zorro,mono,camello,oso,leon,perico","cebra,lapa",,ballena,0.028559775342623064
+2026-12-28 14:00:00,2026-12-28,14:00,MISS,"ballena,venado,raton,delfin,zorro,rana,toro,leon,mono,oso","cebra,perico",,ballena,0.028736100725531583
+2026-12-28 15:00:00,2026-12-28,15:00,HIT,"ballena,venado,zorro,delfin,leon,toro,mono,oso,caballo,burro","perico,venado",venado,ballena,0.028468712820967718
+2026-12-28 16:00:00,2026-12-28,16:00,HIT,"ballena,delfin,toro,leon,zorro,iguana,caballo,oso,mono,burro","gato,zorro",zorro,ballena,0.028389162735201156
+2026-12-28 17:00:00,2026-12-28,17:00,MISS,"ballena,delfin,rana,chivo,toro,leon,burro,raton,iguana,elefante","culebra,paloma",,ballena,0.028339759415684566
+2026-12-28 18:00:00,2026-12-28,18:00,HIT,"delfin,oso,rana,toro,leon,burro,caballo,chivo,iguana,camello","jirafa,leon",leon,delfin,0.028181606438299315
+2026-12-28 19:00:00,2026-12-28,19:00,MISS,"delfin,chivo,caballo,ballena,iguana,burro,oso,toro,elefante,ardilla","lapa,pescado",,delfin,0.02829011120801369
