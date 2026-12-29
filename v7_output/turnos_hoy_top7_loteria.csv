@@ -1,13 +1,1 @@
-﻿datetime,date,time,status,top_list,real_animals,hit_animals
-2026-12-28 08:00:00,2026-12-28,08:00,HIT,"rana,delfin,camello,ballena,jirafa,zorro,ciempies,raton,mono,toro,perico,alacran,paloma,culebra","ardilla,jirafa",jirafa
-2026-12-28 09:00:00,2026-12-28,09:00,MISS,"delfin,ballena,rana,camello,zorro,paloma,raton,mono,toro,ciempies,tigre,gallo,alacran,perico","chivo,gato",
-2026-12-28 10:00:00,2026-12-28,10:00,HIT,"delfin,ballena,ciempies,rana,raton,zorro,toro,mono,paloma,camello,gallina,culebra,perico,pescado","caiman,paloma",paloma
-2026-12-28 11:00:00,2026-12-28,11:00,HIT,"delfin,rana,ballena,raton,toro,venado,ciempies,culebra,camello,gallo,perico,tigre,alacran,gallina","gallo,tigre","gallo,tigre"
-2026-12-28 12:00:00,2026-12-28,12:00,HIT,"rana,ballena,venado,zorro,delfin,raton,toro,ciempies,mono,perico,oso,cebra,burro,culebra","aguila,ciempies",ciempies
-2026-12-28 13:00:00,2026-12-28,13:00,MISS,"ballena,venado,delfin,rana,zorro,camello,iguana,oso,mono,perico,caballo,leon,burro,raton","cebra,lapa",
-2026-12-28 14:00:00,2026-12-28,14:00,HIT,"ballena,venado,delfin,rana,raton,zorro,toro,mono,leon,oso,perico,burro,caballo,zamuro","cebra,perico",perico
-2026-12-28 15:00:00,2026-12-28,15:00,HIT,"venado,ballena,delfin,toro,zorro,leon,mono,oso,caballo,burro,chivo,zamuro,alacran,elefante","perico,venado",venado
-2026-12-28 16:00:00,2026-12-28,16:00,HIT,"ballena,delfin,toro,leon,iguana,caballo,oso,zorro,burro,chivo,camello,zamuro,mono,culebra","gato,zorro",zorro
-2026-12-28 17:00:00,2026-12-28,17:00,MISS,"ballena,chivo,delfin,rana,iguana,leon,toro,raton,camello,mono,elefante,burro,alacran,carnero","culebra,paloma",
-2026-12-28 18:00:00,2026-12-28,18:00,HIT,"oso,delfin,burro,elefante,toro,rana,leon,caballo,iguana,chivo,raton,camello,ardilla,alacran","jirafa,leon",leon
-2026-12-28 19:00:00,2026-12-28,19:00,MISS,"delfin,caballo,chivo,oso,iguana,elefante,burro,ballena,toro,mono,ardilla,raton,zamuro,ciempies","lapa,pescado",
+﻿
