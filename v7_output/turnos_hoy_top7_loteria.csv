@@ -1,1 +1,5 @@
-﻿
+﻿datetime,date,time,status,top_list,real_animals,hit_animals
+2026-12-30 08:00:00,2026-12-30,08:00,HIT,"venado,jirafa,ardilla,gato,gallo,cebra,camello,iguana,raton,elefante,delfin,burro,zamuro,carnero","leon,zamuro",zamuro
+2026-12-30 09:00:00,2026-12-30,09:00,MISS,"venado,ardilla,gallo,jirafa,gato,iguana,cebra,mono,zorro,delfin,lapa,ballena,camello,burro",rana,
+2026-12-30 10:00:00,2026-12-30,10:00,MISS,"venado,gato,ardilla,zorro,gallo,cebra,ciempies,lapa,jirafa,mono,raton,ballena,carnero,aguila","vaca,zamuro",
+2026-12-30 11:00:00,2026-12-30,11:00,HIT,"venado,lapa,zorro,jirafa,cebra,iguana,ciempies,gallo,ballena,gato,ardilla,perico,mono,delfin",zorro,zorro
