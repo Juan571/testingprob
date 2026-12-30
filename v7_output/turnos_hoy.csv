@@ -1,13 +1,1 @@
-﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
-2026-12-29 08:00:00,2026-12-29,08:00,HIT,"chivo,delfin,ballena,rana,burro,iguana,elefante,caballo,camello,raton","delfin,pescado",delfin,chivo,0.02837807115234965
-2026-12-29 09:00:00,2026-12-29,09:00,MISS,"chivo,burro,iguana,elefante,camello,caiman,caballo,zamuro,raton,rana","lapa,vaca",,chivo,0.02840521592397489
-2026-12-29 10:00:00,2026-12-29,10:00,MISS,"chivo,ballena,iguana,burro,elefante,camello,caballo,oso,raton,venado","cebra,zorro",,chivo,0.028259485239636672
-2026-12-29 11:00:00,2026-12-29,11:00,HIT,"chivo,ballena,venado,ardilla,caiman,caballo,elefante,mono,rana,pavo","ballena,oso",ballena,chivo,0.028318069071051787
-2026-12-29 12:00:00,2026-12-29,12:00,HIT,"chivo,venado,ardilla,iguana,caiman,elefante,toro,aguila,camello,ciempies","aguila,ciempies","aguila,ciempies",chivo,0.02852303586723056
-2026-12-29 13:00:00,2026-12-29,13:00,MISS,"chivo,ardilla,venado,iguana,caiman,elefante,caballo,camello,gato,pavo","perico,tigre",,chivo,0.028749547759285368
-2026-12-29 14:00:00,2026-12-29,14:00,HIT,"chivo,ardilla,venado,caiman,elefante,iguana,gallo,caballo,pavo,carnero","caballo,lapa",caballo,chivo,0.028691713657939308
-2026-12-29 15:00:00,2026-12-29,15:00,HIT,"chivo,venado,iguana,elefante,gallo,pavo,carnero,toro,raton,rana","chivo,pavo","chivo,pavo",chivo,0.02874217822321806
-2026-12-29 16:00:00,2026-12-29,16:00,MISS,"venado,ardilla,iguana,caiman,gallo,elefante,gato,toro,carnero,raton","culebra,pescado",,venado,0.02854105961495331
-2026-12-29 17:00:00,2026-12-29,17:00,HIT,"iguana,gato,caiman,gallo,carnero,raton,paloma,elefante,mono,toro","caiman,gallina",caiman,iguana,0.028146890135049726
-2026-12-29 18:00:00,2026-12-29,18:00,MISS,"venado,ardilla,jirafa,gallo,paloma,toro,gato,raton,burro,carnero","caballo,gallina",,venado,0.028472863729132537
-2026-12-29 19:00:00,2026-12-29,19:00,HIT,"venado,ardilla,paloma,gallo,jirafa,carnero,cebra,raton,toro,leon","leon,paloma","leon,paloma",venado,0.02839921349756051
+﻿
