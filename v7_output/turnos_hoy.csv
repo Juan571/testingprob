@@ -9,3 +9,5 @@
 2026-12-30 15:00:00,2026-12-30,15:00,HIT,"lapa,perico,cebra,gato,ballena,iguana,delfin,caballo,gallo,aguila","aguila,gallo","aguila,gallo",lapa,0.02828692636313315
 2026-12-30 16:00:00,2026-12-30,16:00,MISS,"lapa,venado,gato,cebra,perico,caballo,delfin,ballena,iguana,ardilla","ciempies,perro",,lapa,0.028456891256545484
 2026-12-30 17:00:00,2026-12-30,17:00,HIT,"lapa,gato,venado,caballo,cebra,ballena,delfin,ardilla,oso,iguana","ballena,delfin","ballena,delfin",lapa,0.028776483434985387
+2026-12-30 18:00:00,2026-12-30,18:00,MISS,"lapa,venado,caballo,cebra,perico,oso,paloma,tigre,ardilla,caiman","iguana,leon",,lapa,0.028847604557058308
+2026-12-30 19:00:00,2026-12-30,19:00,MISS,"lapa,caballo,venado,oso,gato,ardilla,perico,paloma,caiman,pavo","jirafa,vaca",,lapa,0.02890849481911004
