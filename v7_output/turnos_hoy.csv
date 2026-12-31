@@ -1,1 +1,8 @@
-﻿
+﻿datetime,date,time,status,top10,real_animals,hit_animals,top1,top1_probability
+2026-12-31 08:00:00,2026-12-31,08:00,MISS,"lapa,cebra,caballo,perico,ardilla,oso,pavo,tigre,caiman,zorro","burro,chivo",,lapa,0.028967030943068864
+2026-12-31 09:00:00,2026-12-31,09:00,HIT,"lapa,caballo,cebra,caiman,perico,oso,gallina,venado,zorro,tigre","oso,zorro","oso,zorro",lapa,0.028778252486863446
+2026-12-31 10:00:00,2026-12-31,10:00,MISS,"lapa,caballo,cebra,perico,caiman,ardilla,venado,gato,tigre,culebra","alacran,rana",,lapa,0.028882937239240947
+2026-12-31 11:00:00,2026-12-31,11:00,MISS,"lapa,caballo,cebra,gallina,caiman,venado,pavo,culebra,tigre,paloma","ardilla,delfin",,lapa,0.02844422937607973
+2026-12-31 12:00:00,2026-12-31,12:00,MISS,"perico,caballo,caiman,venado,gallina,cebra,pavo,paloma,tigre,aguila","leon,oso",,perico,0.027919545293981708
+2026-12-31 13:00:00,2026-12-31,13:00,MISS,"lapa,caballo,caiman,gallina,perico,cebra,venado,gato,paloma,aguila","culebra,elefante",,lapa,0.02866014875285722
+2026-12-31 14:00:00,2026-12-31,14:00,HIT,"lapa,caballo,perico,gallina,pescado,paloma,tigre,cebra,pavo,gato","carnero,perico",perico,lapa,0.02860850642407783

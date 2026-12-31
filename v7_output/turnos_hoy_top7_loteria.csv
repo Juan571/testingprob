@@ -1,1 +1,8 @@
-﻿
+﻿datetime,date,time,status,top_list,real_animals,hit_animals
+2026-12-31 08:00:00,2026-12-31,08:00,HIT,"lapa,caballo,cebra,ardilla,tigre,oso,perico,caiman,pavo,gato,zorro,elefante,carnero,chivo","burro,chivo",chivo
+2026-12-31 09:00:00,2026-12-31,09:00,HIT,"lapa,caballo,caiman,oso,perico,zorro,cebra,venado,gallina,tigre,pescado,ardilla,paloma,gato","oso,zorro","oso,zorro"
+2026-12-31 10:00:00,2026-12-31,10:00,MISS,"lapa,caballo,cebra,caiman,perico,venado,gato,tigre,carnero,ardilla,camello,culebra,elefante,zamuro","alacran,rana",
+2026-12-31 11:00:00,2026-12-31,11:00,MISS,"lapa,cebra,caballo,gallina,venado,gato,caiman,paloma,tigre,pavo,zamuro,culebra,pescado,carnero","ardilla,delfin",
+2026-12-31 12:00:00,2026-12-31,12:00,MISS,"perico,paloma,caiman,caballo,gallina,pavo,venado,tigre,cebra,aguila,zamuro,lapa,gato,culebra","leon,oso",
+2026-12-31 13:00:00,2026-12-31,13:00,HIT,"lapa,caballo,venado,perico,caiman,cebra,gato,gallina,aguila,paloma,culebra,zamuro,ciempies,elefante","culebra,elefante","culebra,elefante"
+2026-12-31 14:00:00,2026-12-31,14:00,HIT,"lapa,perico,gallina,caballo,pescado,paloma,gato,tigre,cebra,aguila,pavo,venado,carnero,gallo","carnero,perico","carnero,perico"
